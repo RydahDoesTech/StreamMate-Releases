@@ -1,9 +1,9 @@
 {
-    "versionCode":  473859,
-    "versionName":  "0.14.0",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.14.0-473859/streammate-473859.apk",
-    "sha256":  "aec1a55a104c6fc338b573032d4007ed63c60c15f37a9c50506d139029dc8639",
-    "size":  18120661,
-    "notes":  "StreamMate now comes in two builds. The Google Play build is installed and updated by Google Play, so it has no Updates page. The Dev build gets test builds straight away through Settings \u003e Updates, and installs next to the Play copy with its own data. About shows \"Dev build\" next to the build number. To move your setup over, back it up in Settings \u003e Backup and restore it in the other app.\nRecordings and reminders: onboarding\u0027s Reminders page now also asks for Android\u0027s Alarms \u0026 reminders access, so they start right on time. If it\u0027s off, Settings \u003e Recordings has an Allow alarms button.",
-    "sourceCommit":  "1f6a96a5573f1570c4f6b1f4c42fa5f3d40f6f95"
+    "versionCode":  478656,
+    "versionName":  "0.15.0",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.15.0-478656/streammate-478656.apk",
+    "sha256":  "cb8c6afe2dd95bd7937edcc783cad30b83e9c7c5563193d50611e87a87796aca",
+    "size":  18320488,
+    "notes":  "Google Drive backup: Settings \u003e Backup \u003e Connect Google Drive keeps a backup in a private folder of your own Google Drive that only StreamMate can see. Back up settings and favorites, or add a password to include provider logins, encrypted on this device before upload. Restore from Drive, Delete my cloud backup, and Sign out of Google Drive are on the same page.\n\nLive TV keeps going by itself: when a channel stops, keeps buffering or freezes, StreamMate reconnects up to five times and shows Reconnecting while it does. If it still can\u0027t, press Live to try again.\n\nMulti-view: screens no longer stay black until you move around. In Picture in picture, click (or tap) the small picture to swap it with the big one; hold OK for its menu. The menu also has Swap the big and small pictures.\n\nSports on phones: From your interests shows the two teams side by side again, with the time or score between them.\n\nSettings \u003e About: the troubleshooting tools are hidden. Tap the build number 7 times to show them.",
+    "sourceCommit":  "a344047ff89cb094b5d33d90a89dc8ffb170299d"
 }
