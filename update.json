@@ -1,9 +1,9 @@
 {
-    "versionCode":  478985,
-    "versionName":  "0.15.0",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.15.0-478985/streammate-478985.apk",
-    "sha256":  "20ced23df00e5dd0365afbf4e6f791ecc36297b02fb280f41d949f1216a3243b",
-    "size":  18320488,
-    "notes":  "Google Drive backup: Settings \u003e Backup \u003e Connect Google Drive keeps a backup in a private folder of your own Google Drive that only StreamMate can see. Back up settings and favorites, or add a password to include provider logins, encrypted on this device before upload. Restore from Drive, Delete my cloud backup, and Sign out of Google Drive are on the same page.\n\nLive TV keeps going by itself: when a channel stops, keeps buffering or freezes, StreamMate reconnects up to five times and shows Reconnecting while it does. If it still can\u0027t, press Live to try again.\n\nMulti-view: screens no longer stay black until you move around. In Picture in picture, click (or tap) the small picture to swap it with the big one; hold OK for its menu. The menu also has Swap the big and small pictures.\n\nSports on phones: From your interests shows the two teams side by side again, with the time or score between them.\n\nSettings \u003e About: the troubleshooting tools are hidden. Tap the build number 7 times to show them.\n\nSports cards in From your interests now take each team\u0027s colour on its own side, like the schedule cards.",
-    "sourceCommit":  "ab77434e09cb7007a105c241d6774bfd89d2a8f5"
+    "versionCode":  479398,
+    "versionName":  "0.15.1",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.15.1-479398/streammate-479398.apk",
+    "sha256":  "d38b4c0e213ffe40e0e8ac23be4fa60928f626e5f4ea30b4c1c4c17ee26c4182",
+    "size":  18336940,
+    "notes":  "Multi-view on TV: changing the layout (for example to Picture in picture) no longer leaves the screens black until you press a button. Back closes a screen\u0027s menu or the channel list in one press.",
+    "sourceCommit":  "ae8cdf516475696db404120a204b915211e967aa"
 }
