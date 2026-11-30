@@ -1,9 +1,9 @@
 {
-    "versionCode":  478656,
+    "versionCode":  478985,
     "versionName":  "0.15.0",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.15.0-478656/streammate-478656.apk",
-    "sha256":  "cb8c6afe2dd95bd7937edcc783cad30b83e9c7c5563193d50611e87a87796aca",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.15.0-478985/streammate-478985.apk",
+    "sha256":  "20ced23df00e5dd0365afbf4e6f791ecc36297b02fb280f41d949f1216a3243b",
     "size":  18320488,
-    "notes":  "Google Drive backup: Settings \u003e Backup \u003e Connect Google Drive keeps a backup in a private folder of your own Google Drive that only StreamMate can see. Back up settings and favorites, or add a password to include provider logins, encrypted on this device before upload. Restore from Drive, Delete my cloud backup, and Sign out of Google Drive are on the same page.\n\nLive TV keeps going by itself: when a channel stops, keeps buffering or freezes, StreamMate reconnects up to five times and shows Reconnecting while it does. If it still can\u0027t, press Live to try again.\n\nMulti-view: screens no longer stay black until you move around. In Picture in picture, click (or tap) the small picture to swap it with the big one; hold OK for its menu. The menu also has Swap the big and small pictures.\n\nSports on phones: From your interests shows the two teams side by side again, with the time or score between them.\n\nSettings \u003e About: the troubleshooting tools are hidden. Tap the build number 7 times to show them.",
-    "sourceCommit":  "a344047ff89cb094b5d33d90a89dc8ffb170299d"
+    "notes":  "Google Drive backup: Settings \u003e Backup \u003e Connect Google Drive keeps a backup in a private folder of your own Google Drive that only StreamMate can see. Back up settings and favorites, or add a password to include provider logins, encrypted on this device before upload. Restore from Drive, Delete my cloud backup, and Sign out of Google Drive are on the same page.\n\nLive TV keeps going by itself: when a channel stops, keeps buffering or freezes, StreamMate reconnects up to five times and shows Reconnecting while it does. If it still can\u0027t, press Live to try again.\n\nMulti-view: screens no longer stay black until you move around. In Picture in picture, click (or tap) the small picture to swap it with the big one; hold OK for its menu. The menu also has Swap the big and small pictures.\n\nSports on phones: From your interests shows the two teams side by side again, with the time or score between them.\n\nSettings \u003e About: the troubleshooting tools are hidden. Tap the build number 7 times to show them.\n\nSports cards in From your interests now take each team\u0027s colour on its own side, like the schedule cards.",
+    "sourceCommit":  "ab77434e09cb7007a105c241d6774bfd89d2a8f5"
 }
