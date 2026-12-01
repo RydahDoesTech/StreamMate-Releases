@@ -1,9 +1,9 @@
 {
-    "versionCode":  479398,
-    "versionName":  "0.15.1",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.15.1-479398/streammate-479398.apk",
-    "sha256":  "d38b4c0e213ffe40e0e8ac23be4fa60928f626e5f4ea30b4c1c4c17ee26c4182",
-    "size":  18336940,
-    "notes":  "Multi-view on TV: changing the layout (for example to Picture in picture) no longer leaves the screens black until you press a button. Back closes a screen\u0027s menu or the channel list in one press.",
-    "sourceCommit":  "ae8cdf516475696db404120a204b915211e967aa"
+    "versionCode":  479783,
+    "versionName":  "0.15.2",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.15.2-479783/streammate-479783.apk",
+    "sha256":  "1dc614f6cf87e844d187ff68e26034ec39b5d6bb25c1f37ac39c88dae6f0885b",
+    "size":  18353692,
+    "notes":  "Voice search, like TiviMate\u0027s: a mic button sits beside the search box and listens right there, with the words appearing as you speak. On a TV whose remote has a microphone, Search starts listening as soon as you open it. The first time, Android asks to let StreamMate use the microphone.\n\nSearch is fast again: with a big TV guide, searching could freeze and keep showing old results, so channels, shows and movies seemed to find nothing. The guide part now answers at once, and lists shows on now and coming up instead of ones that already ended.\n\nPlayer buttons: Settings \u003e Playback and audio \u003e Player buttons lets you show, hide and reorder the buttons under live TV. More always stays at the end, with every action.\n\nMulti-view: holding OK opens a screen\u0027s menu without also choosing its first item when you let go.",
+    "sourceCommit":  "e04f4ada037b6562d2993b5b863c1ae8973b4be3"
 }
