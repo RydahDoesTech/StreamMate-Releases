@@ -1,9 +1,9 @@
 {
-    "versionCode":  479884,
-    "versionName":  "0.15.2",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.15.2-479884/streammate-479884.apk",
-    "sha256":  "72aefdf901914fab5f370538fe0b7acc62c950adcdfe2f0fd9f9bbd5f79e3c02",
-    "size":  18353684,
-    "notes":  "Voice search: a mic button sits beside the search box and listens right there, with the words appearing as you speak. On a TV whose remote has a microphone, Search starts listening as soon as you open it. The first time, Android asks to let StreamMate use the microphone.\n\nSearch is fast again: with a big TV guide, searching could freeze and keep showing old results, so channels, shows and movies seemed to find nothing. The guide part now answers at once, and lists shows on now and coming up instead of ones that already ended.\n\nPlayer buttons: Settings \u003e Playback and audio \u003e Player buttons lets you show, hide and reorder the buttons under live TV. More always stays at the end, with every action.\n\nMulti-view: holding OK opens a screen\u0027s menu without also choosing its first item when you let go.",
-    "sourceCommit":  "c3f9a9899ea0d6477c31b940e61216476d0efec2"
+    "versionCode":  480315,
+    "versionName":  "0.15.3",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.15.3-480315/streammate-480315.apk",
+    "sha256":  "8095f948c66422409dbff6404e51bb3664b5d771b6450bf1cad480f278655e72",
+    "size":  18353800,
+    "notes":  "Restoring a backup now loads your providers\u0027 channels, guide, movies and shows straight away, in the background. When you restore during setup, everything is usually ready by the time you reach Home, with no restart or manual refresh.\n\nThe banner at the top of Home, Shows and Movies now has up to 10 slides (was 8).",
+    "sourceCommit":  "b327f667de14ce81b9b9bfc77429470a578380c2"
 }
