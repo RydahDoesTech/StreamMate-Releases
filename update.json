@@ -1,9 +1,9 @@
 {
-    "versionCode":  481987,
-    "versionName":  "0.17.0",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.17.0-481987/streammate-481987.apk",
-    "sha256":  "ce16bee1b6b0e708542e6395683e84cae24f98ebee569acca4e932df7b58db88",
-    "size":  22716618,
-    "notes":  "Home-screen widgets for phones and tablets: Continue watching (tap a movie to carry on, or a show to open it), Favorite channels (what\u0027s on now; tap to watch), My teams (live scores and next games; tap for Sports) and Up next (your next reminders and recordings). Long-press your home screen and pick Widgets \u003e StreamMate to add one. Their colours follow your phone\u0027s palette and its light or dark mode. When you add one, choose how see-through its background is; on Samsung phones you can also blur the wallpaper behind it. Continue watching and Favorite channels follow the profile in use.\n\nWho\u0027s watching? shown as StreamMate opens: Back now leaves the app instead of carrying on as whoever watched last. Opened from your profile picture, Back still just closes it.",
-    "sourceCommit":  "b0e32c2759b98e56eb7d1f1684e4b0fc803deb15"
+    "versionCode":  482354,
+    "versionName":  "0.17.1",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.17.1-482354/streammate-482354.apk",
+    "sha256":  "2a8f4a1ce8360ec58708dd332a121a43495db97993d676a2a64b143dbe11bf36",
+    "size":  22748700,
+    "notes":  "Widgets look and work better. Their contents now fit whatever size you make them: Continue watching shows as many posters as fit (with a second row when it\u0027s tall, and a compact strip one row high), and Favorite channels, My teams and Up next fill the space they\u0027re given. A change on a widget\u0027s settings (how see-through it is, or blur on Samsung phones) shows straight away. The widget list shows a sample of each widget. A widget that\u0027s still loading shows the same loading bars as the app, and what it\u0027s getting; after an update the first load can take up to a minute.\n\nWidgets now keep up to date while StreamMate is closed. Continue watching shows what Plex has in its own Continue Watching, instead of other titles until StreamMate is opened. Favorite channels shows the same logos and names as the app.\n\nMy teams now shows when the teams you follow play next, laid out like the cards in Sports, rather than live scores, which a widget can\u0027t keep up to date. On a short widget the games sit on the widget itself, larger. Tap a game once it has started to choose where to watch it.\n\nWhat\u0027s new and update pop-ups wait until you\u0027ve picked a profile on Who\u0027s watching?, instead of showing over it. Back on Who\u0027s watching? leaves straight away, without showing the home page for a moment.\n\nOn networks that hand out IPv6 but can\u0027t reach IPv6 sites (phone hotspots, often), sports listings, pictures and other requests no longer wait a minute or more before connecting. StreamMate now tries IPv4 first.\n\nAfter an update or a restart, StreamMate no longer stops responding in the background while setting up your teams\u0027 game alerts.",
+    "sourceCommit":  "07bec15e731a4dfc51a54dc984869547bb3c8099"
 }
