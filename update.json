@@ -1,9 +1,9 @@
 {
-    "versionCode":  481453,
-    "versionName":  "0.16.2",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.16.2-481453/streammate-481453.apk",
-    "sha256":  "98a866a725a5e44053070c8a95a36be9f089d75750d6c1a0069090e721d01234",
-    "size":  21275200,
-    "notes":  "Who\u0027s watching? no longer gets stuck when you pick a profile. Picking one could do nothing until StreamMate was closed and opened again, when sync with Google Drive was slow to answer.\r\n\r\nSync between devices with Include providers no longer adds the same Plex server twice. A Plex server is now the same provider on every device, whichever Plex profile each device or family profile watches as, and each device keeps its own Plex profile. Copies added before are merged into one, keeping their favorites and watching history.\r\n\r\nOn TV, the profile picture in the menu stays round when the clock shows a long time like 11:15 PM.",
-    "sourceCommit":  "2986ce40789baa7b39a6f1d488bf5033d92d7f6e"
+    "versionCode":  481987,
+    "versionName":  "0.17.0",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.17.0-481987/streammate-481987.apk",
+    "sha256":  "ce16bee1b6b0e708542e6395683e84cae24f98ebee569acca4e932df7b58db88",
+    "size":  22716618,
+    "notes":  "Home-screen widgets for phones and tablets: Continue watching (tap a movie to carry on, or a show to open it), Favorite channels (what\u0027s on now; tap to watch), My teams (live scores and next games; tap for Sports) and Up next (your next reminders and recordings). Long-press your home screen and pick Widgets \u003e StreamMate to add one. Their colours follow your phone\u0027s palette and its light or dark mode. When you add one, choose how see-through its background is; on Samsung phones you can also blur the wallpaper behind it. Continue watching and Favorite channels follow the profile in use.\n\nWho\u0027s watching? shown as StreamMate opens: Back now leaves the app instead of carrying on as whoever watched last. Opened from your profile picture, Back still just closes it.",
+    "sourceCommit":  "b0e32c2759b98e56eb7d1f1684e4b0fc803deb15"
 }
