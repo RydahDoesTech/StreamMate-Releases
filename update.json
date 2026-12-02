@@ -1,9 +1,9 @@
 {
-    "versionCode":  481260,
-    "versionName":  "0.16.1",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.16.1-481260/streammate-481260.apk",
-    "sha256":  "fe5ec909d82d2be7f6678e8d171e18658712ea2cf6e411f5e72eb449cae7f65c",
-    "size":  21275012,
-    "notes":  "Profile switcher: with two or more family profiles, your profile picture sits beside Search on phones and tablets, and in the menu on TV. Pick it to see Who\u0027s watching? with everyone\u0027s picture (the profile in use is already selected and marked Watching now), then choose who\u0027s watching, add a profile or manage them. Settings \u003e Family \u003e Ask who\u0027s watching shows it when StreamMate opens, and when you come back after 15 minutes or more (off unless you turn it on). Leaving a child profile still needs the parent PIN.\r\n\r\nEach profile now has its own favorites (channels, movies and shows) and watching history (recently watched, Continue watching and where you stopped). A new profile starts with none; what you had before belongs to the profile that was in use. Providers, teams, interests and settings are shared. With Sync between devices, each profile\u0027s favorites follow that profile, and backups (to a file or Google Drive) now include your profiles and each one\u0027s favorites.\r\n\r\nPlex: each profile watches as its own Plex Home profile, so everyone sees their own library, Continue Watching and watched marks. The first time a profile is used, StreamMate asks which Plex profile it is; change it later in that profile\u0027s settings.\r\n\r\nProfile pictures: in a profile\u0027s settings, Choose picture offers over 1,500 pictures in 64 styles, sorted like the DiceBear library they come from: pick Characters, Minimalist or Scenes, then a style, then a picture, or keep the initial. Each profile also has its own colour. Animated styles move on Who\u0027s watching?. Credits are in Settings \u003e About.\r\n\r\nOn TV, the profile picture in the menu is easier to spot when it\u0027s selected: it grows, with a white ring and a glow.",
-    "sourceCommit":  "b252af704a8ed923e271101bf0de12c635e53174"
+    "versionCode":  481453,
+    "versionName":  "0.16.2",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.16.2-481453/streammate-481453.apk",
+    "sha256":  "98a866a725a5e44053070c8a95a36be9f089d75750d6c1a0069090e721d01234",
+    "size":  21275200,
+    "notes":  "Who\u0027s watching? no longer gets stuck when you pick a profile. Picking one could do nothing until StreamMate was closed and opened again, when sync with Google Drive was slow to answer.\r\n\r\nSync between devices with Include providers no longer adds the same Plex server twice. A Plex server is now the same provider on every device, whichever Plex profile each device or family profile watches as, and each device keeps its own Plex profile. Copies added before are merged into one, keeping their favorites and watching history.\r\n\r\nOn TV, the profile picture in the menu stays round when the clock shows a long time like 11:15 PM.",
+    "sourceCommit":  "2986ce40789baa7b39a6f1d488bf5033d92d7f6e"
 }
