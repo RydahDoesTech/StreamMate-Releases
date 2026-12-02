@@ -1,9 +1,9 @@
 {
-    "versionCode":  482354,
-    "versionName":  "0.17.1",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.17.1-482354/streammate-482354.apk",
-    "sha256":  "2a8f4a1ce8360ec58708dd332a121a43495db97993d676a2a64b143dbe11bf36",
-    "size":  22748700,
-    "notes":  "Widgets look and work better. Their contents now fit whatever size you make them: Continue watching shows as many posters as fit (with a second row when it\u0027s tall, and a compact strip one row high), and Favorite channels, My teams and Up next fill the space they\u0027re given. A change on a widget\u0027s settings (how see-through it is, or blur on Samsung phones) shows straight away. The widget list shows a sample of each widget. A widget that\u0027s still loading shows the same loading bars as the app, and what it\u0027s getting; after an update the first load can take up to a minute.\n\nWidgets now keep up to date while StreamMate is closed. Continue watching shows what Plex has in its own Continue Watching, instead of other titles until StreamMate is opened. Favorite channels shows the same logos and names as the app.\n\nMy teams now shows when the teams you follow play next, laid out like the cards in Sports, rather than live scores, which a widget can\u0027t keep up to date. On a short widget the games sit on the widget itself, larger. Tap a game once it has started to choose where to watch it.\n\nWhat\u0027s new and update pop-ups wait until you\u0027ve picked a profile on Who\u0027s watching?, instead of showing over it. Back on Who\u0027s watching? leaves straight away, without showing the home page for a moment.\n\nOn networks that hand out IPv6 but can\u0027t reach IPv6 sites (phone hotspots, often), sports listings, pictures and other requests no longer wait a minute or more before connecting. StreamMate now tries IPv4 first.\n\nAfter an update or a restart, StreamMate no longer stops responding in the background while setting up your teams\u0027 game alerts.",
-    "sourceCommit":  "07bec15e731a4dfc51a54dc984869547bb3c8099"
+    "versionCode":  482377,
+    "versionName":  "0.17.2",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.17.2-482377/streammate-482377.apk",
+    "sha256":  "bbeaa7eaab06fb8b3a1bc062ee5fdccd5a3e8320b6e32d8172d8b2e46b6e0977",
+    "size":  22748848,
+    "notes":  "Sync between devices and backups now include six settings they had missed: Player buttons (which buttons show under live TV, and their order), the subtitle look, Up next timing, Open in full screen for autoplay, double tap for full screen, and the TV backdrop. A device sends only settings you\u0027ve changed on it, so the one where you set these up shares them with the rest. Remote buttons, the menu bar, guide layout, page layouts, the glass look and the start screen still stay on each device.",
+    "sourceCommit":  "63407e7c111996b49987de1f76afe0961bb09f68"
 }
