@@ -1,9 +1,9 @@
 {
-    "versionCode":  480315,
-    "versionName":  "0.15.3",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.15.3-480315/streammate-480315.apk",
-    "sha256":  "8095f948c66422409dbff6404e51bb3664b5d771b6450bf1cad480f278655e72",
-    "size":  18353800,
-    "notes":  "Restoring a backup now loads your providers\u0027 channels, guide, movies and shows straight away, in the background. When you restore during setup, everything is usually ready by the time you reach Home, with no restart or manual refresh.\n\nThe banner at the top of Home, Shows and Movies now has up to 10 slides (was 8).",
-    "sourceCommit":  "b327f667de14ce81b9b9bfc77429470a578380c2"
+    "versionCode":  481056,
+    "versionName":  "0.16.0",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.16.0-481056/streammate-481056.apk",
+    "sha256":  "689e1bd500365f938e2f750f8fab0f704133c10426bd665f4a5e1e3dec048862",
+    "size":  18412768,
+    "notes":  "Sync between devices: Settings \u003e Backup \u003e Google Drive \u003e Sync between devices keeps your favorites, favorite movies and shows, group and channel changes, your own groups, followed teams, sports interests, family profiles and most settings the same on every device signed in to the same Google account. Changes made on one device show up on the others when StreamMate opens there. Favorites and other provider items apply where the same provider and login are set up. Remote buttons, the menu bar, guide layout and page sizes stay per device. Turn on Include providers to sync your providers and their logins too: they\u0027re encrypted on the device with a password you choose (the same on each device) before upload. Removing a provider on one device keeps it on the others.\r\n\r\nSchedule \u0026 catch-up: hold OK on a channel (long-press on a phone) and pick Schedule \u0026 catch-up to see its programmes day by day, back as far as your provider\u0027s catch-up goes and a week ahead. Replay anything that\u0027s finished, start what\u0027s on now from the beginning (hold it), jump back 30 minutes to 4 hours, or set reminders for what\u0027s coming. StreamMate now keeps past listings for as many days as each channel can replay, instead of two.\r\n\r\nMovies and Shows now list every title from your providers. Big catalogues used to stop at 2,000 titles; the rest now load as you scroll.\r\n\r\nChild profiles can block movie and show categories and media server libraries, not only live TV groups. Anything in a blocked one asks for the parent PIN.\r\n\r\nPlex: a PIN-protected profile, including the owner\u0027s, asks for its PIN when you pick it.",
+    "sourceCommit":  "5abcf53279da4e05996fc33937aebd649e44951a"
 }
