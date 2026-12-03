@@ -1,9 +1,9 @@
 {
-    "versionCode":  482377,
-    "versionName":  "0.17.2",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.17.2-482377/streammate-482377.apk",
-    "sha256":  "bbeaa7eaab06fb8b3a1bc062ee5fdccd5a3e8320b6e32d8172d8b2e46b6e0977",
-    "size":  22748848,
-    "notes":  "Sync between devices and backups now include six settings they had missed: Player buttons (which buttons show under live TV, and their order), the subtitle look, Up next timing, Open in full screen for autoplay, double tap for full screen, and the TV backdrop. A device sends only settings you\u0027ve changed on it, so the one where you set these up shares them with the rest. Remote buttons, the menu bar, guide layout, page layouts, the glass look and the start screen still stay on each device.",
-    "sourceCommit":  "63407e7c111996b49987de1f76afe0961bb09f68"
+    "versionCode":  483388,
+    "versionName":  "0.17.3",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.17.3-483388/streammate-483388.apk",
+    "sha256":  "b1a2606b057d73c440d27aba59944afc4361b6f1ad4676d90b41af29dbdb2896",
+    "size":  22765644,
+    "notes":  "Widgets: their titles are in capitals, like the app\u0027s own section labels, and My teams sits in the middle of the widget instead of low.\n\nWho\u0027s watching? on TV is smoother as StreamMate opens: the page behind it waits until you\u0027ve picked a profile. A child profile\u0027s Kids tag is no longer covered by the highlight ring.\n\nSwitching profiles stops what\u0027s playing, after saving where it stopped, so it isn\u0027t filed under the next profile.\n\nPicture-in-picture on TV: press the remote\u0027s Home button while something is playing and it carries on in a small window, on TVs that support it. On phones and tablets it now works from Settings too.\n\nMore on phones lists sections in your menu bar\u0027s order.\n\nPhones: the buttons on the small picture hide after a few seconds, also when one tap opens full screen; a tap brings them back, and the next one goes full screen. Before, they could stay up.\n\nSettings \u003e General: Open in full screen under Start playing is gone, as Open StreamMate on \u003e Last channel, full screen does the same. If you had it on, StreamMate now opens on Last channel.",
+    "sourceCommit":  "4eb93192da167dea6b6e05d2620c6c39e6a3e088"
 }
