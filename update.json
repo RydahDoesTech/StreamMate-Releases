@@ -1,9 +1,9 @@
 {
-    "versionCode":  483663,
-    "versionName":  "0.17.5",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.17.5-483663/streammate-483663.apk",
-    "sha256":  "35258ebc7ebe74e85c47833adbd98da22af82f0d5f0ce4724f4c0c9a13d25695",
-    "size":  22782408,
-    "notes":  "TV: the menu across the top fades smoothly into the page instead of ending in a line, and on Android 12 and newer TVs, with frosted glass on, what\u0027s under it is blurred too.\n\nShow, movie and event descriptions: the extra details some providers add, such as \"¤ Category: Movies, History. ...\", now show as bullet points (\"• Category: Movies, History\"). They update as the guide next refreshes.",
-    "sourceCommit":  "2ba9635f415e0ea0067f6ead0a4de56e3cd5c29c"
+    "versionCode":  483703,
+    "versionName":  "0.17.6",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.17.6-483703/streammate-483703.apk",
+    "sha256":  "0deb8693f4f15e653623bc7a7ebc776ae265357206f34a2771b45ef27e139708",
+    "size":  22782556,
+    "notes":  "Tablets and unfolded foldables: the menu can now sit across the top instead of down the side. Choose Top in Settings \u003e Menu bar \u003e Menu position. Side stays the default. The bar holds your profile picture, your menu bar\u0027s sections, More and Settings, and the page below gets the full width.\n\nWhere the menu sits is now each device\u0027s own choice and no longer syncs, so a TV, a tablet and a foldable can each be set up their own way.\n\nDescriptions saved before 0.17.5 now show their extra details as bullet points straight away, without waiting for the guide to update.",
+    "sourceCommit":  "17ca0ed93be5e180e4bc3eb07b8add32100dcd94"
 }
