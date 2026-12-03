@@ -1,9 +1,9 @@
 {
-    "versionCode":  483703,
-    "versionName":  "0.17.6",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.17.6-483703/streammate-483703.apk",
-    "sha256":  "0deb8693f4f15e653623bc7a7ebc776ae265357206f34a2771b45ef27e139708",
-    "size":  22782556,
-    "notes":  "Tablets and unfolded foldables: the menu can now sit across the top instead of down the side. Choose Top in Settings \u003e Menu bar \u003e Menu position. Side stays the default. The bar holds your profile picture, your menu bar\u0027s sections, More and Settings, and the page below gets the full width.\n\nWhere the menu sits is now each device\u0027s own choice and no longer syncs, so a TV, a tablet and a foldable can each be set up their own way.\n\nDescriptions saved before 0.17.5 now show their extra details as bullet points straight away, without waiting for the guide to update.",
-    "sourceCommit":  "17ca0ed93be5e180e4bc3eb07b8add32100dcd94"
+    "versionCode":  483756,
+    "versionName":  "0.17.7",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.17.7-483756/streammate-483756.apk",
+    "sha256":  "94ea77d2102cb8092c419b677d96923ff0b556e500ee12fae437d798637e52cf",
+    "size":  22799236,
+    "notes":  "Each family profile now has its own interests, teams and sports. Home\u0027s banners and suggestions and the Sports page follow whoever is watching, and each profile\u0027s choices sync with it. The likes already on this device go to the first grown-up profile.\n\nNew profiles get a short setup the first time they\u0027re picked: what they like to watch, then their sports and teams. Every step can be skipped, and Settings \u003e Profiles can bring it back. Kids profiles start with Animation, Family and Kids picked, and aren\u0027t offered grown-up genres.\n\nKids profiles\u0027 banners only show programmes the guide lists for children or families, and each profile keeps its own banners from last time, so nobody else\u0027s flash up first.\n\nInterests match more guides: genres such as \"Animated\", \"Children\", \"Sitcom\" and \"Sci-Fi\", and \"Category:\" lines in descriptions, now count.",
+    "sourceCommit":  "dc009848253933bdd3e1e4512151ed12b4b3b5ac"
 }
