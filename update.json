@@ -1,9 +1,9 @@
 {
-    "versionCode":  483388,
-    "versionName":  "0.17.3",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.17.3-483388/streammate-483388.apk",
-    "sha256":  "b1a2606b057d73c440d27aba59944afc4361b6f1ad4676d90b41af29dbdb2896",
-    "size":  22765644,
-    "notes":  "Widgets: their titles are in capitals, like the app\u0027s own section labels, and My teams sits in the middle of the widget instead of low.\n\nWho\u0027s watching? on TV is smoother as StreamMate opens: the page behind it waits until you\u0027ve picked a profile. A child profile\u0027s Kids tag is no longer covered by the highlight ring.\n\nSwitching profiles stops what\u0027s playing, after saving where it stopped, so it isn\u0027t filed under the next profile.\n\nPicture-in-picture on TV: press the remote\u0027s Home button while something is playing and it carries on in a small window, on TVs that support it. On phones and tablets it now works from Settings too.\n\nMore on phones lists sections in your menu bar\u0027s order.\n\nPhones: the buttons on the small picture hide after a few seconds, also when one tap opens full screen; a tap brings them back, and the next one goes full screen. Before, they could stay up.\n\nSettings \u003e General: Open in full screen under Start playing is gone, as Open StreamMate on \u003e Last channel, full screen does the same. If you had it on, StreamMate now opens on Last channel.",
-    "sourceCommit":  "4eb93192da167dea6b6e05d2620c6c39e6a3e088"
+    "versionCode":  483598,
+    "versionName":  "0.17.4",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.17.4-483598/streammate-483598.apk",
+    "sha256":  "cd18b6c1679cb3f65b9e5c7ea28465d3c206f43482222aaeb08a23d9203339d6",
+    "size":  22765836,
+    "notes":  "TV: the menu can now sit across the top, as on Google TV, and does unless you choose otherwise. It holds your tabs in your menu bar\u0027s order, with your profile picture by the logo, then Refresh, Settings and the clock. Up from a page\u0027s top row, holding Up anywhere on a page, or Back goes to it; it slides away as you scroll down, and in the guide it comes down when you press Back. Settings \u003e Menu bar \u003e Menu position switches between Top and Side.\n\nTV: Home\u0027s banner art runs up behind the menu, so there\u0027s no hard line under it.\n\nWho\u0027s watching? on TV starts on the profile in use, so pressing OK straight away keeps it.",
+    "sourceCommit":  "455b5a0d86087afde3aca40a055d02d4e6ddcc0a"
 }
