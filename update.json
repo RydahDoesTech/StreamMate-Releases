@@ -1,9 +1,9 @@
 {
-    "versionCode":  483598,
-    "versionName":  "0.17.4",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.17.4-483598/streammate-483598.apk",
-    "sha256":  "cd18b6c1679cb3f65b9e5c7ea28465d3c206f43482222aaeb08a23d9203339d6",
-    "size":  22765836,
-    "notes":  "TV: the menu can now sit across the top, as on Google TV, and does unless you choose otherwise. It holds your tabs in your menu bar\u0027s order, with your profile picture by the logo, then Refresh, Settings and the clock. Up from a page\u0027s top row, holding Up anywhere on a page, or Back goes to it; it slides away as you scroll down, and in the guide it comes down when you press Back. Settings \u003e Menu bar \u003e Menu position switches between Top and Side.\n\nTV: Home\u0027s banner art runs up behind the menu, so there\u0027s no hard line under it.\n\nWho\u0027s watching? on TV starts on the profile in use, so pressing OK straight away keeps it.",
-    "sourceCommit":  "455b5a0d86087afde3aca40a055d02d4e6ddcc0a"
+    "versionCode":  483663,
+    "versionName":  "0.17.5",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.17.5-483663/streammate-483663.apk",
+    "sha256":  "35258ebc7ebe74e85c47833adbd98da22af82f0d5f0ce4724f4c0c9a13d25695",
+    "size":  22782408,
+    "notes":  "TV: the menu across the top fades smoothly into the page instead of ending in a line, and on Android 12 and newer TVs, with frosted glass on, what\u0027s under it is blurred too.\n\nShow, movie and event descriptions: the extra details some providers add, such as \"¤ Category: Movies, History. ...\", now show as bullet points (\"• Category: Movies, History\"). They update as the guide next refreshes.",
+    "sourceCommit":  "2ba9635f415e0ea0067f6ead0a4de56e3cd5c29c"
 }
