@@ -1,9 +1,9 @@
 {
-    "versionCode":  484146,
-    "versionName":  "0.17.8",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.17.8-484146/streammate-484146.apk",
-    "sha256":  "65f447277ce87be04f60b20bd0ad7e4b460bcddacadf11a03961ee6c14a1bb21",
-    "size":  22799380,
-    "notes":  "TV: picking a tab in the top bar keeps the highlight on that tab while its page loads, instead of jumping to the banner or to whatever\u0027s playing. Press down to move into the page.\n\nTV: the app now starts with the Home tab highlighted, rather than a favorite.\n\nTV: Ways to watch starts on Live, or on the first on-demand copy, instead of Close.\n\nTV: the banner art slowly zooms, as it does on phones and tablets. It stays still when motion is turned off.",
-    "sourceCommit":  "2310609de88fa64a3a75c456adfb8d7d0426be65"
+    "versionCode":  484178,
+    "versionName":  "0.17.9",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.17.9-484178/streammate-484178.apk",
+    "sha256":  "7167cba2116ced26f3198be6b5a053ad84699709a930bf407df501d6b98e1169",
+    "size":  22815996,
+    "notes":  "Setting up on a new device: Restore from backup can now sign in with Google. If your other devices sync, your profiles, favorites, teams and settings come straight back, and your providers too once you enter your sync password. Otherwise your Google Drive backup is restored. Setup then skips ahead to the steps left for this device.\n\nSetup has a new Who\u0027s Watching step after your sources. Add your own profile and one for each person, including Kids profiles with a daily limit and bedtime, or skip it. The interests you pick next are yours, and everyone else gets their own short setup the first time they\u0027re picked.\n\nTV: moving onto a text field no longer opens the keyboard. Press OK on the field to type.",
+    "sourceCommit":  "a2c6dc3ea6cc5cc3fb1529229971277653b3357a"
 }
