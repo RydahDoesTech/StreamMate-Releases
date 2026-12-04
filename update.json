@@ -1,9 +1,9 @@
 {
-    "versionCode":  484276,
-    "versionName":  "0.18.0",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.18.0-484276/streammate-484276.apk",
-    "sha256":  "24e3053340ee28148e803b644e5c2053cae6cf71dd46576673246e45c30d45f1",
-    "size":  22865519,
-    "notes":  "Family members can now sync their own profile on their own phone, with their own Google account. In Settings \u003e Family, choose a profile, then Their own Google account, and enter their address. StreamMate keeps a copy of that profile and your household\u0027s settings in your Google Drive, shared only with them, and Google emails them how to open it. Other profiles aren\u0027t included, and providers go too, locked with your sync password.\n\nOn their phone, they choose Restore from backup \u003e Join a family profile during setup (or Settings \u003e Backup), sign in, and pick the profile in Google\u0027s file picker. Their favorite channels, shows and movies, interests and teams then stay in sync between their phone and your TV. Your household\u0027s settings and providers follow yours.",
-    "sourceCommit":  "f9d04e424d1f8b5cc77706992c942ab51ae26a57"
+    "versionCode":  484853,
+    "versionName":  "0.18.1",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.18.1-484853/streammate-484853.apk",
+    "sha256":  "38cd8fa93786f7a713ca108c4c5b68ae1f2a7a174894b779e6e1b6088603d85f",
+    "size":  22865591,
+    "notes":  "Joining a family profile on your own phone now asks for the sync password during setup, so the household\u0027s providers come along straight away. If you skipped it, Settings \u003e Backup now has an Enter password button to add them later.",
+    "sourceCommit":  "427d44dd48ffde238738bf7e1c548275a0d281c6"
 }
