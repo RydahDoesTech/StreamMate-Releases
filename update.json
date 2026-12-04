@@ -1,9 +1,9 @@
 {
-    "versionCode":  484894,
-    "versionName":  "0.18.2",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.18.2-484894/streammate-484894.apk",
-    "sha256":  "a976fd63be86f2faaf9c9f86fb6291459c92fb063279e999bade71840b2fe310",
-    "size":  22865647,
-    "notes":  "After restoring or joining a family profile during setup, the next steps no longer ask you to set up sources or profiles you already have. Setup goes straight on to reminders.",
-    "sourceCommit":  "3ba9efd879f7ba7952b9e31edc5a172c8e6b315b"
+    "versionCode":  485048,
+    "versionName":  "0.18.3",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.18.3-485048/streammate-485048.apk",
+    "sha256":  "b7d7423024be97d222f393c9443538f3dbccd69f17563253531f21f54bf14cf6",
+    "size":  22865807,
+    "notes":  "Posters say how you can watch in words now: a line under the time reads Live, Upcoming or VOD (or a mix, like Live • VOD), in place of the colored tags on the art.\r\n\r\nOn TVs and tablets, the featured title\u0027s artwork reaches further down the page and fades out behind the first row, so less of it is cut off.\r\n\r\nThe My teams widget keeps its games centered at more sizes.",
+    "sourceCommit":  "cf3c5d36830bb9e53cc712a1dad8893e26303983"
 }
