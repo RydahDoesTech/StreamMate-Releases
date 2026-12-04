@@ -1,9 +1,9 @@
 {
-    "versionCode":  484178,
-    "versionName":  "0.17.9",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.17.9-484178/streammate-484178.apk",
-    "sha256":  "7167cba2116ced26f3198be6b5a053ad84699709a930bf407df501d6b98e1169",
-    "size":  22815996,
-    "notes":  "Setting up on a new device: Restore from backup can now sign in with Google. If your other devices sync, your profiles, favorites, teams and settings come straight back, and your providers too once you enter your sync password. Otherwise your Google Drive backup is restored. Setup then skips ahead to the steps left for this device.\n\nSetup has a new Who\u0027s Watching step after your sources. Add your own profile and one for each person, including Kids profiles with a daily limit and bedtime, or skip it. The interests you pick next are yours, and everyone else gets their own short setup the first time they\u0027re picked.\n\nTV: moving onto a text field no longer opens the keyboard. Press OK on the field to type.",
-    "sourceCommit":  "a2c6dc3ea6cc5cc3fb1529229971277653b3357a"
+    "versionCode":  484276,
+    "versionName":  "0.18.0",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.18.0-484276/streammate-484276.apk",
+    "sha256":  "24e3053340ee28148e803b644e5c2053cae6cf71dd46576673246e45c30d45f1",
+    "size":  22865519,
+    "notes":  "Family members can now sync their own profile on their own phone, with their own Google account. In Settings \u003e Family, choose a profile, then Their own Google account, and enter their address. StreamMate keeps a copy of that profile and your household\u0027s settings in your Google Drive, shared only with them, and Google emails them how to open it. Other profiles aren\u0027t included, and providers go too, locked with your sync password.\n\nOn their phone, they choose Restore from backup \u003e Join a family profile during setup (or Settings \u003e Backup), sign in, and pick the profile in Google\u0027s file picker. Their favorite channels, shows and movies, interests and teams then stay in sync between their phone and your TV. Your household\u0027s settings and providers follow yours.",
+    "sourceCommit":  "f9d04e424d1f8b5cc77706992c942ab51ae26a57"
 }
