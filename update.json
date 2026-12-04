@@ -1,9 +1,9 @@
 {
-    "versionCode":  484853,
-    "versionName":  "0.18.1",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.18.1-484853/streammate-484853.apk",
-    "sha256":  "38cd8fa93786f7a713ca108c4c5b68ae1f2a7a174894b779e6e1b6088603d85f",
-    "size":  22865591,
-    "notes":  "Joining a family profile on your own phone now asks for the sync password during setup, so the household\u0027s providers come along straight away. If you skipped it, Settings \u003e Backup now has an Enter password button to add them later.",
-    "sourceCommit":  "427d44dd48ffde238738bf7e1c548275a0d281c6"
+    "versionCode":  484894,
+    "versionName":  "0.18.2",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.18.2-484894/streammate-484894.apk",
+    "sha256":  "a976fd63be86f2faaf9c9f86fb6291459c92fb063279e999bade71840b2fe310",
+    "size":  22865647,
+    "notes":  "After restoring or joining a family profile during setup, the next steps no longer ask you to set up sources or profiles you already have. Setup goes straight on to reminders.",
+    "sourceCommit":  "3ba9efd879f7ba7952b9e31edc5a172c8e6b315b"
 }
