@@ -1,9 +1,9 @@
 {
-    "versionCode":  485048,
-    "versionName":  "0.18.3",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.18.3-485048/streammate-485048.apk",
-    "sha256":  "b7d7423024be97d222f393c9443538f3dbccd69f17563253531f21f54bf14cf6",
-    "size":  22865807,
-    "notes":  "Posters say how you can watch in words now: a line under the time reads Live, Upcoming or VOD (or a mix, like Live • VOD), in place of the colored tags on the art.\r\n\r\nOn TVs and tablets, the featured title\u0027s artwork reaches further down the page and fades out behind the first row, so less of it is cut off.\r\n\r\nThe My teams widget keeps its games centered at more sizes.",
-    "sourceCommit":  "cf3c5d36830bb9e53cc712a1dad8893e26303983"
+    "versionCode":  485683,
+    "versionName":  "0.18.4",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.18.4-485683/streammate-485683.apk",
+    "sha256":  "eb4a37bf9296490560cf8b4f2857495822af9226357e0389847c57cf28140b19",
+    "size":  22865919,
+    "notes":  "After restoring during setup, your channels, guide and movies start loading as soon as your trial or plan begins, so Home is ready when you get there.\r\n\r\nSync between devices keeps working on TVs and other devices with more than one Google account. If Google ever asks again, Settings \u003e Backup now has a Reconnect Google Drive button.\r\n\r\nOn TV, the highlight around a selected poster is no longer cut off at the top or at the ends of a row.",
+    "sourceCommit":  "ce490d9aa0596b12f8838fe43010febf27dfebf3"
 }
