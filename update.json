@@ -1,9 +1,9 @@
 {
-    "versionCode":  485683,
+    "versionCode":  485784,
     "versionName":  "0.18.4",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.18.4-485683/streammate-485683.apk",
-    "sha256":  "eb4a37bf9296490560cf8b4f2857495822af9226357e0389847c57cf28140b19",
-    "size":  22865919,
-    "notes":  "After restoring during setup, your channels, guide and movies start loading as soon as your trial or plan begins, so Home is ready when you get there.\r\n\r\nSync between devices keeps working on TVs and other devices with more than one Google account. If Google ever asks again, Settings \u003e Backup now has a Reconnect Google Drive button.\r\n\r\nOn TV, the highlight around a selected poster is no longer cut off at the top or at the ends of a row.",
-    "sourceCommit":  "ce490d9aa0596b12f8838fe43010febf27dfebf3"
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.18.4-485784/streammate-485784.apk",
+    "sha256":  "857be2ed97c7c037d95ea681c512036cb9581bcb42857fa3a066c6878fe055cf",
+    "size":  22865915,
+    "notes":  "After restoring during setup, your channels, guide and movies start loading as soon as your trial or plan begins, so Home is ready when you get there.\r\n\r\nWhen sync between devices needs Google Drive connected again, Settings \u003e Backup now has a Reconnect Google Drive button.\r\n\r\nOn TV, the highlight around a selected poster is no longer cut off at the top or at the ends of a row.",
+    "sourceCommit":  "f16f4135955933235a4cffadefd8dd8771db1bb7"
 }
