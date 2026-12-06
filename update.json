@@ -1,9 +1,9 @@
 {
-    "versionCode":  486462,
-    "versionName":  "0.18.5",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.18.5-486462/streammate-486462.apk",
-    "sha256":  "11f5fde8a2823199357b6e3135618252c1ce1e0d71291b546d3282a0f86a38ff",
-    "size":  22865939,
-    "notes":  "On TV, pressing Down from the featured title at the top of a page now goes to the first poster in the row below.",
-    "sourceCommit":  "507f1b4f6e25a5df98bf9ae07fdcea425d47485e"
+    "versionCode":  487037,
+    "versionName":  "0.18.6",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.18.6-487037/streammate-487037.apk",
+    "sha256":  "a83ceaec1966a5933817f2057efa7bdd251c1e737b73799c895066884522f6db",
+    "size":  22882443,
+    "notes":  "While the featured titles at the top of Home, Shows and Movies change by themselves, the current dot fills up to show when the next one is coming.\n\nOn TV, going back up to the featured title at the top of a page shows all of it again, instead of leaving its top under the menu bar.\n\nOn TV, the highlight around the first and last posters in For you on Shows and Movies is no longer cut off.\n\nFor you on Shows and Movies lists each title once, even when its listings are grouped differently.",
+    "sourceCommit":  "f39851bb8b06754aec1024ba2c55d4660cde3f67"
 }
