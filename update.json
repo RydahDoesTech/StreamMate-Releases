@@ -1,9 +1,9 @@
 {
-    "versionCode":  489309,
-    "versionName":  "0.19.0",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.0-489309/streammate-489309.apk",
-    "sha256":  "4be05f829703df373831d35cebf233e994e4ccdbb15baccfe720c06ea78f6180",
-    "size":  23145149,
-    "notes":  "On TV, connecting Google Drive now starts with signing in on your phone: scan the code on screen, or go to the address shown and enter the code, and the TV connects by itself once you allow it. Using the TV\u0027s own Google account is still there as the other choice. This also works on TVs where Google\u0027s sign-in couldn\u0027t finish.\n\nYour backup and sync between devices now live in a StreamMate folder in your Google Drive, instead of a hidden one, so TVs can reach them. StreamMate can still only see the files it makes there, nothing else in your Drive. What\u0027s in the hidden folder moves over by itself the first time each device connects, so open StreamMate on your phone first.\n\nPhones and tablets may ask once to connect Google Drive again, to allow the new folder.\n\nSigning in to Plex, Trakt and Simkl on TV shows a QR code too: scan it and the sign-in page opens on your phone with the code already filled in. Links in Settings and About show as a QR code on TV, to open on your phone. On phones and tablets, Plex sign-in has a button that opens plex.tv in your browser, so there\u0027s no code to type.\n\nMovies and episodes: double-tap the right side of the video to skip forward 10 seconds, or the left side to go back. Keep tapping and it adds up: 20 seconds, 30 and so on. On TV, Left and Right on the remote do the same, and the skip buttons in the controls now go 10 seconds either way.\n\nA movie or episode you\u0027re partway through shows how far you got as a ring on its Resume button, with the time left, instead of a bar under it.",
-    "sourceCommit":  "b40a9f5865b4771e10720a9e09c8e83888584458"
+    "versionCode":  489566,
+    "versionName":  "0.19.1",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.1-489566/streammate-489566.apk",
+    "sha256":  "754ab28effce70ddd09ca2913b0337337e027760876f12bb325eb1730282f460",
+    "size":  23161737,
+    "notes":  "On TV, the page for a movie or show now looks like Plex\u0027s: the art fills the right side, and the title, details, story and Play sit at the top left. Opening it no longer scrolls the page down to Play.\n\nShows on TV have their seasons along the top, and each season\u0027s episodes in a row of pictures below, marked watched or partway through. Cast comes after them.\n\nMovies on TV show the video, audio and subtitles next to Play; choose audio or subtitles from there.\n\nRows where you pick one choice, such as seasons, categories and settings, now sit in a dark bar with the chosen one ringed in white.",
+    "sourceCommit":  "40cd4239a39ee71810ad1fb56728494398371049"
 }
