@@ -1,9 +1,9 @@
 {
-    "versionCode":  489566,
-    "versionName":  "0.19.1",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.1-489566/streammate-489566.apk",
-    "sha256":  "754ab28effce70ddd09ca2913b0337337e027760876f12bb325eb1730282f460",
-    "size":  23161737,
-    "notes":  "On TV, the page for a movie or show now looks like Plex\u0027s: the art fills the right side, and the title, details, story and Play sit at the top left. Opening it no longer scrolls the page down to Play.\n\nShows on TV have their seasons along the top, and each season\u0027s episodes in a row of pictures below, marked watched or partway through. Cast comes after them.\n\nMovies on TV show the video, audio and subtitles next to Play; choose audio or subtitles from there.\n\nRows where you pick one choice, such as seasons, categories and settings, now sit in a dark bar with the chosen one ringed in white.",
-    "sourceCommit":  "40cd4239a39ee71810ad1fb56728494398371049"
+    "versionCode":  489813,
+    "versionName":  "0.19.2",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.2-489813/streammate-489813.apk",
+    "sha256":  "2dbcf36b71f4441f8da145573b1076fc3730bc67eb8c08d1d9f2914098c0ab9b",
+    "size":  23178213,
+    "notes":  "Score cards show each team\u0027s record for the season under its name.\n\nOn TV, live score tiles have room for two three-digit scores, so a basketball game over 100 no longer pushes the other team\u0027s score out.",
+    "sourceCommit":  "42080d3ce3aa782138abd88bd32ca209953ff0cc"
 }
