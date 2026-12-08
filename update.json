@@ -1,9 +1,9 @@
 {
-    "versionCode":  489863,
-    "versionName":  "0.19.3",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.3-489863/streammate-489863.apk",
-    "sha256":  "703ede72fe1196ea94ab3be1f4b8fb0c3074ddcc87813c20eba8e48d036f98bb",
-    "size":  23178337,
-    "notes":  "On TV, a show\u0027s page opens on a Show tab with its overview, a poster for each season and the cast, which you can now scroll down to. Specials come before Season 1.\n\nPicking a season shows its episodes as pictures with the focused episode\u0027s title, date, length, rating and story above them, so titles are no longer cut off, and its Play and other buttons below.",
-    "sourceCommit":  "fb6e61b2b0d143b16fde3e2d5d531cbda2adc76d"
+    "versionCode":  490859,
+    "versionName":  "0.19.5",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.5-490859/streammate-490859.apk",
+    "sha256":  "d1083bf3996cce313f4e31fd54530ff1dd630ba59fc75f31bf66452d1be11e7b",
+    "size":  23244285,
+    "notes":  "The controls over movies and episodes no longer sit in a box: the picture is darkened at the top and bottom, with the title\u0027s logo, year, length, genres, age rating, scores and the file\u0027s picture and sound at the top left, the time and when it ends at the top right, and an edge-to-edge seek bar with round buttons below. Live TV\u0027s info bar sits on the picture too.\n\nA movie or show\u0027s page shows each rating site\u0027s score with its mark (IMDb, critics, audience and TMDB). Pick someone in the cast to open their page: who they are, their movies and shows in your library and what else they\u0027re known for.\n\nOn TVs that can blur, the top menu is frosted glass; the menu\u0027s order syncs between your devices; and upcoming games for the teams you follow show both teams\u0027 records.",
+    "sourceCommit":  "0dcc568569bda92cea4175ab8f085dd9708e84c0"
 }
