@@ -1,9 +1,9 @@
 {
-    "versionCode":  489813,
-    "versionName":  "0.19.2",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.2-489813/streammate-489813.apk",
-    "sha256":  "2dbcf36b71f4441f8da145573b1076fc3730bc67eb8c08d1d9f2914098c0ab9b",
-    "size":  23178213,
-    "notes":  "Score cards show each team\u0027s record for the season under its name.\n\nOn TV, live score tiles have room for two three-digit scores, so a basketball game over 100 no longer pushes the other team\u0027s score out.",
-    "sourceCommit":  "42080d3ce3aa782138abd88bd32ca209953ff0cc"
+    "versionCode":  489863,
+    "versionName":  "0.19.3",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.3-489863/streammate-489863.apk",
+    "sha256":  "703ede72fe1196ea94ab3be1f4b8fb0c3074ddcc87813c20eba8e48d036f98bb",
+    "size":  23178337,
+    "notes":  "On TV, a show\u0027s page opens on a Show tab with its overview, a poster for each season and the cast, which you can now scroll down to. Specials come before Season 1.\n\nPicking a season shows its episodes as pictures with the focused episode\u0027s title, date, length, rating and story above them, so titles are no longer cut off, and its Play and other buttons below.",
+    "sourceCommit":  "fb6e61b2b0d143b16fde3e2d5d531cbda2adc76d"
 }
