@@ -1,9 +1,9 @@
 {
-    "versionCode":  491330,
+    "versionCode":  491384,
     "versionName":  "0.19.7",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.7-491330/streammate-491330.apk",
-    "sha256":  "79643a5497b2ecfb0b23d2ae2d0b2830bff5c8803a41c766c59a077fd7a78c15",
-    "size":  23277421,
-    "notes":  "Live TV\u0027s info (the channel, what\u0027s on and its description) now sits on a see-through dark panel when you bring up the controls, so it\u0027s easy to read over any picture.",
-    "sourceCommit":  "29868b9d41eec38b9d05a15d77638339cbf0ec50"
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.7-491384/streammate-491384.apk",
+    "sha256":  "1043598f86e1ef144965f67ce7c4af252db67d3649fb90e824dddd6161e1aa95",
+    "size":  23293873,
+    "notes":  "Live TV\u0027s controls now look like the movie player\u0027s. The top shows the show or movie\u0027s logo, its year, genres, age rating and score, the time and when it ends. The bottom of the picture is shaded edge to edge, fading in smoothly above the channel name, so the channel, what\u0027s on and its description are easy to read over any picture. The buttons run to the edges of the screen and fade out there instead of being cut off.",
+    "sourceCommit":  "fcd421fa35ccd6a2a019d42f1cb9fcef29ef673f"
 }
