@@ -1,9 +1,9 @@
 {
-    "versionCode":  491061,
-    "versionName":  "0.19.6",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.6-491061/streammate-491061.apk",
-    "sha256":  "cf6f70176bbbd32eb512858879c083edcfb6588a936a5b7e5d510c4f25335a4d",
-    "size":  23277361,
-    "notes":  "Cast now sends the video itself to a Chromecast or Google TV, and your phone becomes the remote, with a seek bar, play and pause, skip and Stop casting. Plex, Jellyfin and Emby send a stream made for the TV; playlists send their own stream.\n\nMovies and episodes from Plex, Jellyfin and Emby show their chapters, with Skip intro and Skip credits where the server knows them. The skip buttons count the seconds as you tap, the play and skip buttons are see-through, and going back from someone\u0027s page keeps your place on the movie or show page.",
-    "sourceCommit":  "dcfbb9a2b7bdacaf0b12c489f2a6bd2d455c0904"
+    "versionCode":  491330,
+    "versionName":  "0.19.7",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.7-491330/streammate-491330.apk",
+    "sha256":  "79643a5497b2ecfb0b23d2ae2d0b2830bff5c8803a41c766c59a077fd7a78c15",
+    "size":  23277421,
+    "notes":  "Live TV\u0027s info (the channel, what\u0027s on and its description) now sits on a see-through dark panel when you bring up the controls, so it\u0027s easy to read over any picture.",
+    "sourceCommit":  "29868b9d41eec38b9d05a15d77638339cbf0ec50"
 }
