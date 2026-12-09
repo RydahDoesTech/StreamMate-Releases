@@ -1,9 +1,9 @@
 {
-    "versionCode":  490859,
-    "versionName":  "0.19.5",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.5-490859/streammate-490859.apk",
-    "sha256":  "d1083bf3996cce313f4e31fd54530ff1dd630ba59fc75f31bf66452d1be11e7b",
-    "size":  23244285,
-    "notes":  "The controls over movies and episodes no longer sit in a box: the picture is darkened at the top and bottom, with the title\u0027s logo, year, length, genres, age rating, scores and the file\u0027s picture and sound at the top left, the time and when it ends at the top right, and an edge-to-edge seek bar with round buttons below. Live TV\u0027s info bar sits on the picture too.\n\nA movie or show\u0027s page shows each rating site\u0027s score with its mark (IMDb, critics, audience and TMDB). Pick someone in the cast to open their page: who they are, their movies and shows in your library and what else they\u0027re known for.\n\nOn TVs that can blur, the top menu is frosted glass; the menu\u0027s order syncs between your devices; and upcoming games for the teams you follow show both teams\u0027 records.",
-    "sourceCommit":  "0dcc568569bda92cea4175ab8f085dd9708e84c0"
+    "versionCode":  491061,
+    "versionName":  "0.19.6",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.6-491061/streammate-491061.apk",
+    "sha256":  "cf6f70176bbbd32eb512858879c083edcfb6588a936a5b7e5d510c4f25335a4d",
+    "size":  23277361,
+    "notes":  "Cast now sends the video itself to a Chromecast or Google TV, and your phone becomes the remote, with a seek bar, play and pause, skip and Stop casting. Plex, Jellyfin and Emby send a stream made for the TV; playlists send their own stream.\n\nMovies and episodes from Plex, Jellyfin and Emby show their chapters, with Skip intro and Skip credits where the server knows them. The skip buttons count the seconds as you tap, the play and skip buttons are see-through, and going back from someone\u0027s page keeps your place on the movie or show page.",
+    "sourceCommit":  "dcfbb9a2b7bdacaf0b12c489f2a6bd2d455c0904"
 }
