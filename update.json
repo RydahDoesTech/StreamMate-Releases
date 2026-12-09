@@ -1,9 +1,9 @@
 {
-    "versionCode":  491384,
-    "versionName":  "0.19.7",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.7-491384/streammate-491384.apk",
-    "sha256":  "1043598f86e1ef144965f67ce7c4af252db67d3649fb90e824dddd6161e1aa95",
-    "size":  23293873,
-    "notes":  "Live TV\u0027s controls now look like the movie player\u0027s. The top shows the show or movie\u0027s logo, its year, genres, age rating and score, the time and when it ends. The bottom of the picture is shaded edge to edge, fading in smoothly above the channel name, so the channel, what\u0027s on and its description are easy to read over any picture. The buttons run to the edges of the screen and fade out there instead of being cut off.",
-    "sourceCommit":  "fcd421fa35ccd6a2a019d42f1cb9fcef29ef673f"
+    "versionCode":  492459,
+    "versionName":  "0.19.8",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.8-492459/streammate-492459.apk",
+    "sha256":  "54c6a01d7cc9394cc32a578f7b57460ccf2b263b96d7b2e10dc9b1b50dcb940a",
+    "size":  23294093,
+    "notes":  "Plex finds your server again by itself when its address changes, like when your home internet gets a new IP or you\u0027re away from home, and keeps working without you doing anything. If you do sign in to Plex again, that\u0027s the only step: it goes back to the same profile and server and saves on its own (a profile with a PIN just asks for the PIN). Change profile is still there to pick another. With one server on your account, it\u0027s picked for you.\r\n\r\nWhen a guide update doesn\u0027t work, the message now says why: the download was empty, it had no shows coming up, or none of its channels matched yours.",
+    "sourceCommit":  "ab74a46a0d1f24c04ff711d1113c1d9ccdcfedfa"
 }
