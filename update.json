@@ -1,9 +1,9 @@
 {
-    "versionCode":  492502,
-    "versionName":  "0.19.9",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.9-492502/streammate-492502.apk",
-    "sha256":  "a7fad8e17e9faa986dc272c4a13ed35b87a3860c01aa976d225fe51bd5268789",
-    "size":  23294269,
-    "notes":  "Locked channels and groups can have their own PIN, apart from the parent PIN for profiles (Settings \u003e Parental lock). With Ask every time, on by default, each locked group you open and each locked channel you play asks for it, on every profile, even right after you\u0027ve entered a PIN. Before, entering the PIN for anything opened every lock until the app closed.\n\nHold a channel in Recently watched on Home for Remove from Recently watched, and hold a title in Continue watching for Remove from Continue watching (for Plex, it\u0027s taken off the server\u0027s own row too). Locked channels no longer show in Recently watched.",
-    "sourceCommit":  "dfd44429154b1bc32b3491103f238fa8d76df784"
+    "versionCode":  492594,
+    "versionName":  "0.19.10",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.10-492594/streammate-492594.apk",
+    "sha256":  "32785b46054e01b8f7e87c81ab57aa85489f3063f2503fedc74a8386a9ffdd35",
+    "size":  23294373,
+    "notes":  "Updating a provider with a very large movie or series list no longer closes the app. The list is now read a piece at a time instead of all at once, which ran devices like the Shield out of memory with no message.",
+    "sourceCommit":  "4507a1ad2df9321c37f7448a01ef9923a0b0a118"
 }
