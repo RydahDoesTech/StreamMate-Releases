@@ -1,9 +1,9 @@
 {
-    "versionCode":  492594,
-    "versionName":  "0.19.10",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.10-492594/streammate-492594.apk",
-    "sha256":  "32785b46054e01b8f7e87c81ab57aa85489f3063f2503fedc74a8386a9ffdd35",
-    "size":  23294373,
-    "notes":  "Updating a provider with a very large movie or series list no longer closes the app. The list is now read a piece at a time instead of all at once, which ran devices like the Shield out of memory with no message.",
-    "sourceCommit":  "4507a1ad2df9321c37f7448a01ef9923a0b0a118"
+    "versionCode":  492634,
+    "versionName":  "0.19.11",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.11-492634/streammate-492634.apk",
+    "sha256":  "fdf41547b07029446faa003f26791dc79477f631e5b9cb1036dc5d919aa4bee1",
+    "size":  23294605,
+    "notes":  "Movies and Shows use less memory with a very large catalogue: titles from before a refresh are let go instead of piling up, which slowed the app until Android closed it.\r\n\r\nGuide listings named only by their episode, like \"S17E01\" on 24/7 show channels, now show the show\u0027s name, taken from the channel (\"24/7 Family Guy\" shows as Family Guy), with the episode number in the details.\r\n\r\nA favorite show\u0027s airings stay on Shows and no longer turn up on Movies when the catalogue also has a movie by the same name.",
+    "sourceCommit":  "3fccfde720232f7b4f90a12a8280c781e668d85f"
 }
