@@ -1,9 +1,9 @@
 {
-    "versionCode":  493487,
-    "versionName":  "0.19.14",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.14-493487/streammate-493487.apk",
-    "sha256":  "f607910df4ea0f7c361c1d840442df274645f63cbbe1b693b38bd51aaff4054f",
-    "size":  23328353,
-    "notes":  "Channels in the guide are now listed A to Z, in All channels and in each category, and categories are too. To go back to your provider\u0027s order, choose Provider order under Channel order or Provider categories in Settings \u003e Favorites \u0026 categories. A category you sorted on its own on the TV keeps that order, and so does a category order you arranged by hand.\n\nChannel up and down in the player follow the order the guide shows.",
-    "sourceCommit":  "a8dfe3b07628976b8e245accb4199847f4f13ee8"
+    "versionCode":  493776,
+    "versionName":  "0.19.15",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.15-493776/streammate-493776.apk",
+    "sha256":  "64ca193ebc2b0469924bd1238b1522fcab7f2db4765c9c13d43bde46f1fd8976",
+    "size":  23328533,
+    "notes":  "On phones, More lists a section that isn\u0027t in your menu bar, such as Favorites, right after the one before it (Favorites after Live TV), as on the TV. Settings stays last.\n\nSwiping up on More in the phone\u0027s menu bar opens it too.\n\nOn phones and tablets with Android 14 or later, the Back swipe now previews more places: pop-ups shrink and fade, sheets such as More slide down with your finger, and a Settings page shrinks back toward the list. Let go early and they stay open.",
+    "sourceCommit":  "57933651c8cf2c9294e5b48fb79d81291ded44f6"
 }
