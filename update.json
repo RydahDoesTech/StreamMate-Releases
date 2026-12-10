@@ -1,9 +1,9 @@
 {
-    "versionCode":  492634,
-    "versionName":  "0.19.11",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.11-492634/streammate-492634.apk",
-    "sha256":  "fdf41547b07029446faa003f26791dc79477f631e5b9cb1036dc5d919aa4bee1",
-    "size":  23294605,
-    "notes":  "Movies and Shows use less memory with a very large catalogue: titles from before a refresh are let go instead of piling up, which slowed the app until Android closed it.\r\n\r\nGuide listings named only by their episode, like \"S17E01\" on 24/7 show channels, now show the show\u0027s name, taken from the channel (\"24/7 Family Guy\" shows as Family Guy), with the episode number in the details.\r\n\r\nA favorite show\u0027s airings stay on Shows and no longer turn up on Movies when the catalogue also has a movie by the same name.",
-    "sourceCommit":  "3fccfde720232f7b4f90a12a8280c781e668d85f"
+    "versionCode":  492907,
+    "versionName":  "0.19.12",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.12-492907/streammate-492907.apk",
+    "sha256":  "23a3606671fe596bc5ae977f2f4911f8fdd8c87a498a0c01447692e1819dbc97",
+    "size":  23327937,
+    "notes":  "When play from start or catch-up can\u0027t play, the player now says why, for example when your provider refuses it, instead of staying on a black screen.\r\n\r\nThe Favorites guide lists only the channels you favorited. It no longer adds channels just because they are showing one of your favorite shows. Those showings are still on Home.\r\n\r\nMovies and Shows banners feature this week\u0027s trending and popular movies and shows from TMDB that your providers have, instead of their newest uploads. Live showings of a trending title come first.\r\n\r\nOn a TV, the category buttons under On demand on Movies and Shows can be picked with the remote again. The remote used to skip straight past them.\r\n\r\nHiding a provider\u0027s adult group now hides its other adult groups and its adult movie and show categories as well, including ones a later refresh adds. Showing it again brings them all back.\r\n\r\nA show the guide lists as a movie, such as an hour-long Family Guy special, stays a show when it\u0027s one of your favorites or your provider has the show. It no longer turns up on Movies with another film\u0027s poster. A movie that only shares a favorite show\u0027s name is no longer starred or pushed to the front of For you.\r\n\r\nA movie a provider lists twice, once without its year, now shows once. Ways to watch still offers both copies.\r\n\r\nStreamMate starts faster with a very large provider. An update that brings back the same channels and titles leaves them as they are instead of saving them all again, Movies, Shows, Sports and the guide no longer repeat work they\u0027ve already done, and they keep their results between launches. Live sync\u0027s password check no longer slows each sync. Finding matching on-demand titles no longer reads the whole catalogue for each one.\r\n\r\nA large provider (20,000 or more channels, movies and shows) with Update when the app starts on now updates on start at most once a day, not once an hour. Its settings say so.",
+    "sourceCommit":  "8dea923fa80decfaad2bf8907b3f69a8d4c336a4"
 }
