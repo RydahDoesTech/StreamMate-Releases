@@ -1,9 +1,9 @@
 {
-    "versionCode":  493776,
-    "versionName":  "0.19.15",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.15-493776/streammate-493776.apk",
-    "sha256":  "64ca193ebc2b0469924bd1238b1522fcab7f2db4765c9c13d43bde46f1fd8976",
-    "size":  23328533,
-    "notes":  "On phones, More lists a section that isn\u0027t in your menu bar, such as Favorites, right after the one before it (Favorites after Live TV), as on the TV. Settings stays last.\n\nSwiping up on More in the phone\u0027s menu bar opens it too.\n\nOn phones and tablets with Android 14 or later, the Back swipe now previews more places: pop-ups shrink and fade, sheets such as More slide down with your finger, and a Settings page shrinks back toward the list. Let go early and they stay open.",
-    "sourceCommit":  "57933651c8cf2c9294e5b48fb79d81291ded44f6"
+    "versionCode":  493927,
+    "versionName":  "0.19.16",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.16-493927/streammate-493927.apk",
+    "sha256":  "7cd427c21198361ffc9a51920eb12dc1f86d01c63bcd780f43530720f5423522",
+    "size":  23328729,
+    "notes":  "Sports now finds games on a team\u0027s own channel. If your provider has a channel for each team, such as \"Los Angeles Lakers\" in its NBA category, or a team\u0027s regional network, such as \"Spectrum SportsNet Lakers\", that game lists it under \"Team channel\", even when the channel has no guide. This covers the NFL, NBA, WNBA, MLB, NHL and MLS.\r\n\r\nOn phones, when you open a section that isn\u0027t in your menu bar, such as Favorites from More, it now shows in the menu bar in its usual place (Favorites after Live TV) instead of at the end.",
+    "sourceCommit":  "a2fd2852a16b8795b6195d1081d7d6b099ab32ea"
 }
