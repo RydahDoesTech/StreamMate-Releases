@@ -1,9 +1,9 @@
 {
-    "versionCode":  493981,
-    "versionName":  "0.19.17",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.17-493981/streammate-493981.apk",
-    "sha256":  "8463c1ed52a7523f6e7321966cf93dead9d870f5e874f3230db2719641aa9fd9",
-    "size":  23345209,
-    "notes":  "When you play a game from Sports and come back, the page is where you left it: the same card in the carousel, the same tab and the same spot on the page.\r\n\r\nTeam channels show their team\u0027s logo. A channel your provider gives one team, such as \"Los Angeles Lakers\" in its NBA category, shows the Lakers logo in the guide, channel lists and Sports, and at the top left of the player, as movies and shows do, even when the channel has no guide.",
-    "sourceCommit":  "89951be5915bca717b081e88c3abac06c8edb860"
+    "versionCode":  494248,
+    "versionName":  "0.19.17.1",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.17.1-494248/streammate-494248.apk",
+    "sha256":  "3bfb8bbb25cd7c5fea153f9833c4f0b0213451a3a51d6c18cb760b69dfe48bc5",
+    "size":  23328689,
+    "notes":  "Settings \u003e About \u003e View changelog now opens with StreamMate\u0027s highlights, and older versions are summed up in groups.\r\n\r\nTeam logos in the guide, channel lists and the player have the same outline as on Sports, so dark logos such as the Utah Jazz\u0027s stand out.",
+    "sourceCommit":  "54d6eb38bcf05b76ae7b79127896315cf27eec3f"
 }
