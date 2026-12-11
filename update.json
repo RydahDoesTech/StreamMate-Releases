@@ -1,9 +1,9 @@
 {
-    "versionCode":  494248,
-    "versionName":  "0.19.17.1",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.17.1-494248/streammate-494248.apk",
-    "sha256":  "3bfb8bbb25cd7c5fea153f9833c4f0b0213451a3a51d6c18cb760b69dfe48bc5",
-    "size":  23328689,
-    "notes":  "Settings \u003e About \u003e View changelog now opens with StreamMate\u0027s highlights, and older versions are summed up in groups.\r\n\r\nTeam logos in the guide, channel lists and the player have the same outline as on Sports, so dark logos such as the Utah Jazz\u0027s stand out.",
-    "sourceCommit":  "54d6eb38bcf05b76ae7b79127896315cf27eec3f"
+    "versionCode":  495146,
+    "versionName":  "0.19.18",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.18-495146/streammate-495146.apk",
+    "sha256":  "b112e9afd47b428448e3e10a3acbc11584a757e9929d0addb9beb1cd7ad99bbc",
+    "size":  23328845,
+    "notes":  "On TV, picking a channel on Home opens it full screen, instead of in the small picture.\r\n\r\nWhen an episode ends, the next one starts in 10 seconds, with Play now and Episodes to choose. Back after a movie or episode has ended goes to its page, so a show\u0027s episodes are right there, instead of to Home.\r\n\r\nOn TV, pressing Down while the player\u0027s controls are up opens the chapters, as it does when they\u0027re hidden.",
+    "sourceCommit":  "ffe5735348135a601cd64f467ee470ccc7039bf8"
 }
