@@ -1,9 +1,9 @@
 {
-    "versionCode":  496517,
-    "versionName":  "0.19.19",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.19-496517/streammate-496517.apk",
-    "sha256":  "667d8064a29d1ffdac2a3bd4b7df32727a75888180665d21f2f782578c2251fc",
-    "size":  23361913,
-    "notes":  "On TV, Home, Shows and Movies look more like a streaming service\u0027s home: the featured artwork fills the background behind the page, posters are larger and sit lower, and the title, details and description of what you\u0027ve picked show above them. Titles under posters are gone, since the details above say what each one is.\n\nOn TV, the top bar\u0027s tabs, Refresh and Settings and the clock sit in their own see-through pills, frosted where the TV can blur, and the page above the rows no longer fades out behind the bar.\n\nOn TV, Back from an episode goes to its show\u0027s page, also after the next episode has started on its own.\n\nWith a large provider, the app starts faster: Home\u0027s featured banners from last time show straight away, and less of the guide is gone through at every launch.",
-    "sourceCommit":  "54ee893a66f1ecc2ca782bb54ed7f61663654c22"
+    "versionCode":  496627,
+    "versionName":  "0.19.19.1",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.19.1-496627/streammate-496627.apk",
+    "sha256":  "5e4b27d6252b5279a37fd46846e6e2deab7d60f9bd337291074fe8fc24e9240b",
+    "size":  23362121,
+    "notes":  "On TV, a show or movie\u0027s description that\u0027s cut short can be picked, and shows in full in a pop-up. Cast names under their pictures no longer get cut off, and Back from a season goes to the show\u0027s main page.\n\nOn TV, going down to the playing picture on Home, Shows and Movies keeps the featured slides in place, and moving to Pause or Stop no longer scrolls the page.\n\nThe top bar\u0027s pills are darker where the TV can\u0027t blur, so the tabs and clock are easier to read, and smooth rather than grainy where it can. The featured artwork no longer flickers while the app is starting.",
+    "sourceCommit":  "abafb10579167a1aa18998c7a62fb9044b21e040"
 }
