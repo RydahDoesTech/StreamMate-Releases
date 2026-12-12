@@ -1,9 +1,9 @@
 {
-    "versionCode":  495146,
-    "versionName":  "0.19.18",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.18-495146/streammate-495146.apk",
-    "sha256":  "b112e9afd47b428448e3e10a3acbc11584a757e9929d0addb9beb1cd7ad99bbc",
-    "size":  23328845,
-    "notes":  "On TV, picking a channel on Home opens it full screen, instead of in the small picture.\r\n\r\nWhen an episode ends, the next one starts in 10 seconds, with Play now and Episodes to choose. Back after a movie or episode has ended goes to its page, so a show\u0027s episodes are right there, instead of to Home.\r\n\r\nOn TV, pressing Down while the player\u0027s controls are up opens the chapters, as it does when they\u0027re hidden.",
-    "sourceCommit":  "ffe5735348135a601cd64f467ee470ccc7039bf8"
+    "versionCode":  496517,
+    "versionName":  "0.19.19",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.19-496517/streammate-496517.apk",
+    "sha256":  "667d8064a29d1ffdac2a3bd4b7df32727a75888180665d21f2f782578c2251fc",
+    "size":  23361913,
+    "notes":  "On TV, Home, Shows and Movies look more like a streaming service\u0027s home: the featured artwork fills the background behind the page, posters are larger and sit lower, and the title, details and description of what you\u0027ve picked show above them. Titles under posters are gone, since the details above say what each one is.\n\nOn TV, the top bar\u0027s tabs, Refresh and Settings and the clock sit in their own see-through pills, frosted where the TV can blur, and the page above the rows no longer fades out behind the bar.\n\nOn TV, Back from an episode goes to its show\u0027s page, also after the next episode has started on its own.\n\nWith a large provider, the app starts faster: Home\u0027s featured banners from last time show straight away, and less of the guide is gone through at every launch.",
+    "sourceCommit":  "54ee893a66f1ecc2ca782bb54ed7f61663654c22"
 }
