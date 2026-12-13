@@ -1,9 +1,9 @@
 {
-    "versionCode":  496883,
-    "versionName":  "0.19.20",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.20-496883/streammate-496883.apk",
-    "sha256":  "0fc47179e176d756d875c326e728fbcd07749245f40efa0d99f54df7e4915018",
-    "size":  23395161,
-    "notes":  "The side menu has a new Modern style, now the default when the menu is on the side, with Classic still a choice in Settings \u003e Menu bar.\n\nOn TV, every section\u0027s icon rests in a pill at the left edge, with the clock at the top right, and the menu opens as a panel over the page, with who\u0027s watching on a line of its own, as on Plex. A quick double tap of Left opens it from anywhere, as do Left from a page\u0027s edge and Back; holding Left still runs along a row.\n\nOn tablets and unfolded foldables, the side rail is a slim pill of every section\u0027s icon. Tap one to go there, or tap the menu button or swipe right on the rail for the full menu.",
-    "sourceCommit":  "f5fce0028144dc2622b6653596d310adbd872e82"
+    "versionCode":  496950,
+    "versionName":  "0.19.21",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.21-496950/streammate-496950.apk",
+    "sha256":  "710ae972c0c0f53ae923647a87976f3a7c970ffc924ad2db0ff371a12fb3e8a2",
+    "size":  23395381,
+    "notes":  "On tablets and unfolded foldables, the menu now works as it does on the TV. The search bar across the top is gone: Search is the first button in the menu, and holding it offers the page\u0027s Refresh and Customize.\n\nThe Modern side menu shows only the sections you chose in Settings \u003e Menu bar, with Search at the top and Settings at the bottom, and it\u0027s frosted like the phone\u0027s bar, so the page shows through. Its full menu, from the menu button or a swipe right, still lists everything. The Classic rail has Search and whoever\u0027s watching at the top too.\n\nWith the menu across the top, it looks like the TV\u0027s: Search, the sections and More in one frosted pill, Settings in another, and on Home, Shows and Movies the artwork runs up behind it.",
+    "sourceCommit":  "1e89dc898d8ef319287401ac54ea68f8e0c02b49"
 }
