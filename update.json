@@ -1,9 +1,9 @@
 {
-    "versionCode":  496985,
-    "versionName":  "0.19.22",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.22-496985/streammate-496985.apk",
-    "sha256":  "01632b167160f3baf1d8055b1cb0aae105b1de7b6a3d036ed88fcb20ede4f38c",
-    "size":  23411957,
-    "notes":  "On tablets and unfolded foldables, the menu is properly see-through now: the side menu and the pills across the top blur what\u0027s behind them, as on the TV, instead of showing as solid dark bars. On Home, Shows and Movies the featured artwork reaches the top of the screen, and you can swipe across any part of the artwork to change it, not only the banner itself.\n\nSports: every fight on a UFC card now shows where to watch. Guides list the card under its main event, so each fight on the undercard is matched to the channels showing that card, including listings that only name it by number, like \"UFC 310\".",
-    "sourceCommit":  "8154660451b672c50a5bab31f414582ac668f69f"
+    "versionCode":  499631,
+    "versionName":  "0.19.23",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.23-499631/streammate-499631.apk",
+    "sha256":  "17b49bf9b7ef8e8cce0826e06f92c8aa4ad36a0b2f52c15e4752cdc8e7b31dd3",
+    "size":  23501688,
+    "notes":  "On live TV, the Up next banner\u0027s countdown bar now fills smoothly instead of jumping once a second, and so does the bar on the Next episode card at the end of an episode.\n\nThe Up next countdown and its timing are now only in Settings \u003e Playback and audio. They no longer sit in the players\u0027 own sound panels, where the switch only changed the live TV banner.\n\nBehind the scenes: tidier code, a newer Kotlin, and a newer version of Google\u0027s Cast library for casting.",
+    "sourceCommit":  "3627ad83fc22c04a80495a79f388a1594dbe1510"
 }
