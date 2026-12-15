@@ -1,9 +1,9 @@
 {
-    "versionCode":  500764,
-    "versionName":  "0.19.26",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.26-500764/streammate-500764.apk",
-    "sha256":  "07a8205ed2547f8e12c1de5ca279c5fd8442bb962bf92e8271177c34bc2313b3",
-    "size":  9291491,
-    "notes":  "On Android TV, the StreamMate rows on the home screen now update once when the app starts instead of several times in a row, and always show the right profile\u0027s Continue watching.\n\nIn the Google Play version, purchases are now confirmed with Google Play before they unlock providers. Nothing changes for you: if the check can\u0027t be reached, your purchase still works.",
-    "sourceCommit":  "6cbc630bd317eeadc70ec949925307aafbf29233"
+    "versionCode":  500935,
+    "versionName":  "0.19.27",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.27-500935/streammate-500935.apk",
+    "sha256":  "9313500c7e84cc807823f7d31853a247305b64935df9cdffdc014df2c2527275",
+    "size":  9291635,
+    "notes":  "A new install now always starts with setup, and no longer shows a What\u0027s new pop-up or skips ahead because of something Android restored from an earlier install.",
+    "sourceCommit":  "457fb41c4311d8dd20685300f775052625a3dfdf"
 }
