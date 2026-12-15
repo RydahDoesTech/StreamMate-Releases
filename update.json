@@ -1,9 +1,9 @@
 {
-    "versionCode":  500043,
-    "versionName":  "0.19.25",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.25-500043/streammate-500043.apk",
-    "sha256":  "480592026a53afb45cf51d40720f64633f6e043e4b1b989fe0b946df0b837edc",
-    "size":  9291359,
-    "notes":  "When your provider\u0027s guide only reaches part of a day ahead, StreamMate now fetches it again before it runs out, including when you come back to the app after leaving it open in the background. Before, the guide could run dry between daily updates: every channel said its programme information was unavailable, and Home showed \"No featured artwork available\".\n\nWhile a provider is updating, the banner space on Home, Shows and Movies shows that it\u0027s loading. Channels with nothing on look again within a minute instead of five.",
-    "sourceCommit":  "23f38cfe63ba2ae0729074c75607263d68974b6c"
+    "versionCode":  500764,
+    "versionName":  "0.19.26",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.26-500764/streammate-500764.apk",
+    "sha256":  "07a8205ed2547f8e12c1de5ca279c5fd8442bb962bf92e8271177c34bc2313b3",
+    "size":  9291491,
+    "notes":  "On Android TV, the StreamMate rows on the home screen now update once when the app starts instead of several times in a row, and always show the right profile\u0027s Continue watching.\n\nIn the Google Play version, purchases are now confirmed with Google Play before they unlock providers. Nothing changes for you: if the check can\u0027t be reached, your purchase still works.",
+    "sourceCommit":  "6cbc630bd317eeadc70ec949925307aafbf29233"
 }
