@@ -1,9 +1,9 @@
 {
-    "versionCode":  499631,
-    "versionName":  "0.19.23",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.23-499631/streammate-499631.apk",
-    "sha256":  "17b49bf9b7ef8e8cce0826e06f92c8aa4ad36a0b2f52c15e4752cdc8e7b31dd3",
-    "size":  23501688,
-    "notes":  "On live TV, the Up next banner\u0027s countdown bar now fills smoothly instead of jumping once a second, and so does the bar on the Next episode card at the end of an episode.\n\nThe Up next countdown and its timing are now only in Settings \u003e Playback and audio. They no longer sit in the players\u0027 own sound panels, where the switch only changed the live TV banner.\n\nBehind the scenes: tidier code, a newer Kotlin, and a newer version of Google\u0027s Cast library for casting.",
-    "sourceCommit":  "3627ad83fc22c04a80495a79f388a1594dbe1510"
+    "versionCode":  500003,
+    "versionName":  "0.19.24",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.24-500003/streammate-500003.apk",
+    "sha256":  "0132169df1312b048260876cc9a3e17683834948a37254700cacfd0c86c58813",
+    "size":  9291171,
+    "notes":  "On live TV, the information panel now has the show\u0027s banner art behind it: blurred where your device can blur, otherwise dimmed. Coming back to the app after a while, Home\u0027s featured artwork loads again instead of saying none is available.\n\nWhen a channel keeps failing, StreamMate switches to the same channel from another of your providers and says where it\u0027s playing from. Your guide and favorites stay as they were.\n\nOn Android TV, StreamMate is now on the home screen: what you\u0027re part way through is in the Play Next row, and your favorite channels have a row of their own showing what\u0027s on now. Anything you remove from there stays removed until you watch it again.\n\nWhen you cast, your phone\u0027s media controls now show what\u0027s playing instead of \"Default Media Receiver\".\n\nBehind the scenes: a much smaller download, quicker starts, and far less work while StreamMate is in the background.",
+    "sourceCommit":  "d32cd26008ae4c9fe95507a488f519b5719b6381"
 }
