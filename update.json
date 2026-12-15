@@ -1,9 +1,9 @@
 {
-    "versionCode":  500003,
-    "versionName":  "0.19.24",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.24-500003/streammate-500003.apk",
-    "sha256":  "0132169df1312b048260876cc9a3e17683834948a37254700cacfd0c86c58813",
-    "size":  9291171,
-    "notes":  "On live TV, the information panel now has the show\u0027s banner art behind it: blurred where your device can blur, otherwise dimmed. Coming back to the app after a while, Home\u0027s featured artwork loads again instead of saying none is available.\n\nWhen a channel keeps failing, StreamMate switches to the same channel from another of your providers and says where it\u0027s playing from. Your guide and favorites stay as they were.\n\nOn Android TV, StreamMate is now on the home screen: what you\u0027re part way through is in the Play Next row, and your favorite channels have a row of their own showing what\u0027s on now. Anything you remove from there stays removed until you watch it again.\n\nWhen you cast, your phone\u0027s media controls now show what\u0027s playing instead of \"Default Media Receiver\".\n\nBehind the scenes: a much smaller download, quicker starts, and far less work while StreamMate is in the background.",
-    "sourceCommit":  "d32cd26008ae4c9fe95507a488f519b5719b6381"
+    "versionCode":  500043,
+    "versionName":  "0.19.25",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.25-500043/streammate-500043.apk",
+    "sha256":  "480592026a53afb45cf51d40720f64633f6e043e4b1b989fe0b946df0b837edc",
+    "size":  9291359,
+    "notes":  "When your provider\u0027s guide only reaches part of a day ahead, StreamMate now fetches it again before it runs out, including when you come back to the app after leaving it open in the background. Before, the guide could run dry between daily updates: every channel said its programme information was unavailable, and Home showed \"No featured artwork available\".\n\nWhile a provider is updating, the banner space on Home, Shows and Movies shows that it\u0027s loading. Channels with nothing on look again within a minute instead of five.",
+    "sourceCommit":  "23f38cfe63ba2ae0729074c75607263d68974b6c"
 }
