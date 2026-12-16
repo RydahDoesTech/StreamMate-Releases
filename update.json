@@ -1,9 +1,9 @@
 {
-    "versionCode":  500935,
-    "versionName":  "0.19.27",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.27-500935/streammate-500935.apk",
-    "sha256":  "9313500c7e84cc807823f7d31853a247305b64935df9cdffdc014df2c2527275",
-    "size":  9291635,
-    "notes":  "A new install now always starts with setup, and no longer shows a What\u0027s new pop-up or skips ahead because of something Android restored from an earlier install.",
-    "sourceCommit":  "457fb41c4311d8dd20685300f775052625a3dfdf"
+    "versionCode":  501630,
+    "versionName":  "0.19.29",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.29-501630/streammate-501630.apk",
+    "sha256":  "253af795b1ce8f467329370b62b7261ba14f7e22bf9954e5839cc51d883dce97",
+    "size":  9308767,
+    "notes":  "My list: where each of your favorite shows is on next, and your reminders, on one page. Open it from Settings \u003e Reminders, or give it a remote button.\n\nCustom recording: record a channel for as long as you like, from now or from when the show you picked starts, for half an hour up to four hours or until the show ends. It\u0027s in a channel\u0027s options and can go on a remote button.\n\nNew pages to change many channels at once: Manage favorites, Manage locked channels, Manage hidden channels, and Copy channels to a group. Pick a group, then switch its channels on or off. They\u0027re in Settings \u003e Channel edits and can go on remote buttons. Locked channels ask for your PIN once for the page.\n\nOn live TV, Audio \u0026 subtitles now lists the channel\u0027s own tracks: a second language, closed captions, and the picture qualities a stream offers. Before, it always said there was only one. Video tracks and Closed captions can each go on a remote button, to open only that list.\n\nThe channel list can show in preview mode: the video plays in a window beside the list, with the highlighted channel\u0027s shows under it. OK on another channel plays it in the window; OK on the one playing goes back to full screen. Set it on a remote button, with or without the groups first.\n\nTyping a channel number now finds the channel even when it isn\u0027t in the group you\u0027re watching. In Settings \u003e Remote control, picking a button\u0027s action leaves you on that button, ready for the next one.\n\nAlso in this update (0.19.28):\n\nIn Sports, a channel that more than one of your providers has (or one provider has twice) now shows once, with how many sources it has. If the one playing keeps failing, StreamMate switches to another source on its own.\n\nAfter a long pause, a movie or episode from your media server picks up again where you left it. Before, the server could have let the stream go, and it stopped with a message that it couldn\u0027t load.\n\nSkip credits at the end of the last episode, or a movie, now goes back to its page instead of leaving a black screen. When there\u0027s a next episode, it\u0027s offered straight away. The same happens when one plays to the end with nothing after it.",
+    "sourceCommit":  "3ba7e9fd52e45a47e36c391f073ed9f60780707d"
 }
