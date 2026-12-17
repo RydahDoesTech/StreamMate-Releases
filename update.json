@@ -1,9 +1,9 @@
 {
-    "versionCode":  502860,
-    "versionName":  "0.19.35",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.35-502860/streammate-502860.apk",
-    "sha256":  "18077ed1e01f236cb7f5987cd160fc02a51b1d1905da4a28b31febbd14dfe3c1",
-    "size":  9325595,
-    "notes":  "Light mode on tablets and unfolded phones: the dots under the top picture are dark, so they\u0027re easy to see, followed games on Home have light words on their dark cards, and on unfolded phones the top picture reaches the right edge.",
-    "sourceCommit":  "efd86a3a523ebf3fa1f91b24871dc71ab7fa5aff"
+    "versionCode":  502947,
+    "versionName":  "0.19.36",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.36-502947/streammate-502947.apk",
+    "sha256":  "d8793d0c1138bfec3a2e1e196b25a61d9aba00178862ecab629fa74032ee9621",
+    "size":  9325647,
+    "notes":  "TV: coming back to Home from another page, the remote lands on the top banner again. It sometimes landed on your favorite channels, with no banner picture.",
+    "sourceCommit":  "daa4542b4f1d7e5c8d15858b645e9c8addee782d"
 }
