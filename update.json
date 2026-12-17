@@ -1,9 +1,9 @@
 {
-    "versionCode":  502081,
-    "versionName":  "0.19.30",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.30-502081/streammate-502081.apk",
-    "sha256":  "7b966414b612b65513c631da95f67c27f11ad2bbfa2dd4e3d58f3bfa30a0ee59",
-    "size":  9308835,
-    "notes":  "The Up next banner no longer sits on top of the show\u0027s logo and details while the player controls are showing. It waits until they hide; the controls already say what\u0027s on next.",
-    "sourceCommit":  "e8a1decfdfb44f3510b5f849d56335608e776f35"
+    "versionCode":  502582,
+    "versionName":  "0.19.31",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.31-502582/streammate-502582.apk",
+    "sha256":  "5384634374861f5d2f7765c8001a74da6ceeec5dfdbf624833ed5a609cdefdb6",
+    "size":  9308899,
+    "notes":  "On phones and tablets, the More menu now lists sections in the same order as Settings \u003e Menu bar: your menu bar\u0027s sections first, then the others in their order on that page, with Settings last.",
+    "sourceCommit":  "309d69383c3bae1650cf7f2c083384ad53297815"
 }
