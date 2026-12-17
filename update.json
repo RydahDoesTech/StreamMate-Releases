@@ -1,9 +1,9 @@
 {
-    "versionCode":  502803,
-    "versionName":  "0.19.34",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.34-502803/streammate-502803.apk",
-    "sha256":  "f86d704663ecdb21edbca5955efe6c7d0a226e0170a4e58e36b7734fa6863f4c",
-    "size":  9325515,
-    "notes":  "Light mode on phones and tablets. Settings \u003e Appearance \u003e Theme has Follow system (the default), Light and Dark. The player and movie and show pages stay dark, so pictures and video look their best. The TV is always dark.",
-    "sourceCommit":  "20fb6ea1adeae89df8aba2b88eb64cbaa706dbc1"
+    "versionCode":  502860,
+    "versionName":  "0.19.35",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.35-502860/streammate-502860.apk",
+    "sha256":  "18077ed1e01f236cb7f5987cd160fc02a51b1d1905da4a28b31febbd14dfe3c1",
+    "size":  9325595,
+    "notes":  "Light mode on tablets and unfolded phones: the dots under the top picture are dark, so they\u0027re easy to see, followed games on Home have light words on their dark cards, and on unfolded phones the top picture reaches the right edge.",
+    "sourceCommit":  "efd86a3a523ebf3fa1f91b24871dc71ab7fa5aff"
 }
