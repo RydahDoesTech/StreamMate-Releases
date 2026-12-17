@@ -1,9 +1,9 @@
 {
-    "versionCode":  502702,
-    "versionName":  "0.19.32",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.32-502702/streammate-502702.apk",
-    "sha256":  "0767471641a0572c1ab09c1e4f85cc0dacfbd4896a0d12e611b94d49c9ff4e8e",
-    "size":  9308959,
-    "notes":  "Settings \u003e Menu bar on phones and tablets: sections that aren\u0027t on your menu bar now have arrows too, so you can put them in the order you want. More lists them in that order, with Settings last.",
-    "sourceCommit":  "a0355941936441abc7c4d3f825be9f0ca7af74a0"
+    "versionCode":  502739,
+    "versionName":  "0.19.33",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.33-502739/streammate-502739.apk",
+    "sha256":  "d1bf9e8ee33a8d6931963977150bee3f3e61c0fa544e8affe175309207daba40",
+    "size":  9309047,
+    "notes":  "Settings \u003e Menu bar on phones and tablets: put every section in any order you like, whether it\u0027s on your menu bar or not. The menu bar shows the ones you picked in that order, and More lists them all in it, with Settings last. This order is kept on each device, so it no longer changes the TV\u0027s menu.",
+    "sourceCommit":  "a02bd6d8ffaa70f7c9c29ced87ff74b8546c83c5"
 }
