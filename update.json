@@ -1,9 +1,9 @@
 {
-    "versionCode":  502947,
-    "versionName":  "0.19.36",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.36-502947/streammate-502947.apk",
-    "sha256":  "d8793d0c1138bfec3a2e1e196b25a61d9aba00178862ecab629fa74032ee9621",
-    "size":  9325647,
-    "notes":  "TV: coming back to Home from another page, the remote lands on the top banner again. It sometimes landed on your favorite channels, with no banner picture.",
-    "sourceCommit":  "daa4542b4f1d7e5c8d15858b645e9c8addee782d"
+    "versionCode":  504001,
+    "versionName":  "0.19.37",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.37-504001/streammate-504001.apk",
+    "sha256":  "5bd2134c62de3f8ba3ced5a72b1e1d3ec92e90c6fe5ad00a22e227b334a75bbe",
+    "size":  9325763,
+    "notes":  "TV: after time away from the app, Home opens on the top banner again, and the top of the page always has a picture, even on rows of channels. In movies and shows, Up on the remote reaches the seek bar from every button under it, including Pause. The plans screen shows how much a yearly plan saves against monthly.",
+    "sourceCommit":  "275c9a01270fd12532360efa3c5a048d9a21605d"
 }
