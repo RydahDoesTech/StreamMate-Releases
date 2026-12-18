@@ -1,9 +1,9 @@
 {
-    "versionCode":  504001,
-    "versionName":  "0.19.37",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.37-504001/streammate-504001.apk",
-    "sha256":  "5bd2134c62de3f8ba3ced5a72b1e1d3ec92e90c6fe5ad00a22e227b334a75bbe",
-    "size":  9325763,
-    "notes":  "TV: after time away from the app, Home opens on the top banner again, and the top of the page always has a picture, even on rows of channels. In movies and shows, Up on the remote reaches the seek bar from every button under it, including Pause. The plans screen shows how much a yearly plan saves against monthly.",
-    "sourceCommit":  "275c9a01270fd12532360efa3c5a048d9a21605d"
+    "versionCode":  504047,
+    "versionName":  "0.19.38",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.38-504047/streammate-504047.apk",
+    "sha256":  "4a3196383bb6ce11afe64af8c42ccf7e977c913bb19cf184f908821bd3b09c5f",
+    "size":  9325919,
+    "notes":  "A movie or episode marked watched can be marked not watched again: press the tick on its page once more, and Plex, Emby or Jellyfin hear about it too. Search finds titles without their punctuation, so ARK The Animated finds ARK: The Animated Series, and Movies \u0026 series shows each title once, asking which copy when your providers have more than one. Ways to watch tells apart copies that looked the same.",
+    "sourceCommit":  "aded8c7a4c9438e7c7d83b09da78f844775d5e96"
 }
