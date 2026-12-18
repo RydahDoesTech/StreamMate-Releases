@@ -1,9 +1,9 @@
 {
-    "versionCode":  504532,
-    "versionName":  "0.19.39",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.39-504532/streammate-504532.apk",
-    "sha256":  "a1fe2038cabd9c141aee080974872d6a0c476bcee6bded2c8815737a27436441",
-    "size":  9326127,
-    "notes":  "On the TV, a calmer look. Home shows one quiet line under the focused title, its year, genre, length and IMDb score, and how long is left under a Continue watching poster. A title\u0027s page shows the first few of the cast with their faces, and when you\u0027ve started it, how much is left and where you stopped. The player keeps the title at the top and one line along the bottom: year, length, and what\u0027s playing, like 4K, Dolby Atmos or English 5.1. Play sits big in the middle, chapters are marked on the seek bar, and each button says what it does when you\u0027re on it.",
-    "sourceCommit":  "3a89dd8d682e5a1769280ede48a80069600ecc2f"
+    "versionCode":  504930,
+    "versionName":  "0.19.40",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.40-504930/streammate-504930.apk",
+    "sha256":  "6bc5929dc6734b470091d068599cb0fd404170c675d47a840cebc57ced6448a2",
+    "size":  9342683,
+    "notes":  "Removing a movie or show from Continue watching now forgets where you stopped, here and on your Plex, Emby or Jellyfin server, so its page offers Play again instead of Resume. In live TV\u0027s options, Audio and subtitles is one entry: the tracks, then volume boost and lip sync. Cast to a screen has the cast icon. On phones and tablets, the previous and next channel arrows under live TV can be hidden or moved in Settings, Player buttons, like the other buttons.",
+    "sourceCommit":  "ec8a2eebed238851bb4a1c07a406a2ddc9957a0e"
 }
