@@ -1,9 +1,9 @@
 {
-    "versionCode":  504047,
-    "versionName":  "0.19.38",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.38-504047/streammate-504047.apk",
-    "sha256":  "4a3196383bb6ce11afe64af8c42ccf7e977c913bb19cf184f908821bd3b09c5f",
-    "size":  9325919,
-    "notes":  "A movie or episode marked watched can be marked not watched again: press the tick on its page once more, and Plex, Emby or Jellyfin hear about it too. Search finds titles without their punctuation, so ARK The Animated finds ARK: The Animated Series, and Movies \u0026 series shows each title once, asking which copy when your providers have more than one. Ways to watch tells apart copies that looked the same.",
-    "sourceCommit":  "aded8c7a4c9438e7c7d83b09da78f844775d5e96"
+    "versionCode":  504532,
+    "versionName":  "0.19.39",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.39-504532/streammate-504532.apk",
+    "sha256":  "a1fe2038cabd9c141aee080974872d6a0c476bcee6bded2c8815737a27436441",
+    "size":  9326127,
+    "notes":  "On the TV, a calmer look. Home shows one quiet line under the focused title, its year, genre, length and IMDb score, and how long is left under a Continue watching poster. A title\u0027s page shows the first few of the cast with their faces, and when you\u0027ve started it, how much is left and where you stopped. The player keeps the title at the top and one line along the bottom: year, length, and what\u0027s playing, like 4K, Dolby Atmos or English 5.1. Play sits big in the middle, chapters are marked on the seek bar, and each button says what it does when you\u0027re on it.",
+    "sourceCommit":  "3a89dd8d682e5a1769280ede48a80069600ecc2f"
 }
