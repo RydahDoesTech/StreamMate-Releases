@@ -1,9 +1,9 @@
 {
-    "versionCode":  504930,
-    "versionName":  "0.19.40",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.40-504930/streammate-504930.apk",
-    "sha256":  "6bc5929dc6734b470091d068599cb0fd404170c675d47a840cebc57ced6448a2",
-    "size":  9342683,
-    "notes":  "Removing a movie or show from Continue watching now forgets where you stopped, here and on your Plex, Emby or Jellyfin server, so its page offers Play again instead of Resume. In live TV\u0027s options, Audio and subtitles is one entry: the tracks, then volume boost and lip sync. Cast to a screen has the cast icon. On phones and tablets, the previous and next channel arrows under live TV can be hidden or moved in Settings, Player buttons, like the other buttons.",
-    "sourceCommit":  "ec8a2eebed238851bb4a1c07a406a2ddc9957a0e"
+    "versionCode":  505165,
+    "versionName":  "0.19.41",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.41-505165/streammate-505165.apk",
+    "sha256":  "e516172b1880afacde1014bc2f474d8fd2f58c4f12fc3cfbbe964f0a468eb79f",
+    "size":  9342763,
+    "notes":  "On TV, when you move down into the rows on Home, Shows and Movies, the focused title\u0027s name and story now sit just above the row instead of at the very top of the screen. On a movie\u0027s page, the cast is under Play now, filling the space that was empty at the bottom.",
+    "sourceCommit":  "bd63074094d421e59e76049a49af0c2200a6f4c3"
 }
