@@ -1,9 +1,9 @@
 {
-    "versionCode":  506020,
+    "versionCode":  506962,
     "versionName":  "0.19.43",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.43-506020/streammate-506020.apk",
-    "sha256":  "2856c8e95c093b4597ed6211c7c839be7a047ec0a95e84d215b7b40b6254565f",
-    "size":  9361440,
-    "notes":  "Movies and Shows have Top 10 rows: the ten most popular titles right now that your providers have, numbered in order. You can move or hide the row with Customize. Audio and subtitle choices are remembered for each movie and show, for each profile, even after the app restarts, and a show keeps your language from one episode to the next. Settings › Your stats shows each profile\u0027s time watched, streaks, top shows, movies, channels and genres, and a card for the year. Stats stay on this device. On phones, Stop and Pause on the small picture respond to every tap again; before, many taps were missed. Shows and Movies on phones now have your Continue watching row, as Home does. Right after the app starts, Continue watching no longer lists every Plex movie you once stopped partway; it shows only what Plex itself has in that row.",
-    "sourceCommit":  "223a6bca3b364f6a6a0216aedb20e59c381c00ae"
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.43-506962/streammate-506962.apk",
+    "sha256":  "e78ef53b7077a6b5974e2ee9f43dc9e7c2b9351174d77bc36f352c2bf292e43d",
+    "size":  9361492,
+    "notes":  "Movies and Shows have Top 10 rows: the ten most popular titles right now that your providers have, numbered in order. You can move or hide the row with Customize. Audio and subtitle choices are remembered for each movie and show, for each profile, even after the app restarts, and a show keeps your language from one episode to the next. Settings › Your stats shows each profile\u0027s time watched, streaks, top shows, movies, channels and genres, and a card for the year. Stats stay on this device. On phones, Stop and Pause on the small picture respond to every tap again; before, many taps were missed. Shows and Movies on phones now have your Continue watching row, as Home does. Right after the app starts, Continue watching no longer lists every Plex movie you once stopped partway; it shows only what Plex itself has in that row. On TV, the watch button in the spotlight at the top of a page is no longer cut off when a title is long, and season names under season posters on a show\u0027s page are always shown.",
+    "sourceCommit":  "d4fc5d3b49771f34f9a3ffcec898766afc16f5b0"
 }
