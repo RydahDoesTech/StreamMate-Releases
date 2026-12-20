@@ -1,9 +1,9 @@
 {
-    "versionCode":  506962,
-    "versionName":  "0.19.43",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.43-506962/streammate-506962.apk",
-    "sha256":  "e78ef53b7077a6b5974e2ee9f43dc9e7c2b9351174d77bc36f352c2bf292e43d",
-    "size":  9361492,
-    "notes":  "Movies and Shows have Top 10 rows: the ten most popular titles right now that your providers have, numbered in order. You can move or hide the row with Customize. Audio and subtitle choices are remembered for each movie and show, for each profile, even after the app restarts, and a show keeps your language from one episode to the next. Settings › Your stats shows each profile\u0027s time watched, streaks, top shows, movies, channels and genres, and a card for the year. Stats stay on this device. On phones, Stop and Pause on the small picture respond to every tap again; before, many taps were missed. Shows and Movies on phones now have your Continue watching row, as Home does. Right after the app starts, Continue watching no longer lists every Plex movie you once stopped partway; it shows only what Plex itself has in that row. On TV, the watch button in the spotlight at the top of a page is no longer cut off when a title is long, and season names under season posters on a show\u0027s page are always shown.",
-    "sourceCommit":  "d4fc5d3b49771f34f9a3ffcec898766afc16f5b0"
+    "versionCode":  508224,
+    "versionName":  "0.19.44",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.44-508224/streammate-508224.apk",
+    "sha256":  "756ad8691691b473cbffa867e21b6fc826b18bea6f3728417a645f1af9f01190",
+    "size":  9411248,
+    "notes":  "A Plex movie or episode that sat paused for a few minutes now picks up again when you press play, instead of failing after about 15 seconds. Movies and Shows have a new Library choice with your media servers\u0027 own rows, every title A to Z under Browse with letters down the right edge, Collections and Playlists. On TV, press Right to reach the letters, Up and Down to choose one and OK to go there; the top of the page shows the focused title\u0027s details, story and wide art, and the art for nearby titles loads ahead. Letters with no titles are dimmed. Posters have slightly smaller rounded corners, section headings are bold and white, and Continue watching now sits above your favorite channels on Home. In Sports, the stadium background is redrawn, and a game\u0027s card now lists your local network stations, the teams\u0027 own cities first, with Show all when there are more than eight.",
+    "sourceCommit":  "8b782c0020cf774045cb0b349f3495bc2736b446"
 }
