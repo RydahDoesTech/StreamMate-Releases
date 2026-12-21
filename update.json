@@ -1,9 +1,9 @@
 {
-    "versionCode":  508380,
-    "versionName":  "0.19.45",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.45-508380/streammate-508380.apk",
-    "sha256":  "dcddd1f18b72e123880d76702ca913c17038d6cbf5bcb866a3107c27bbb9218a",
-    "size":  9550135,
-    "notes":  "Recordings are now saved as MP4 videos in your device\u0027s Movies/StreamMate folder, where your file manager and gallery can open them, and they stay if you uninstall the app. Recordings you already have are moved there and turned into MP4 too. On phones and tablets, a finished recording has a Share button, to send it to Drive, Quick Share or another app. On phones and tablets, swiping up from the bottom edge (or down from the top) of a full-screen channel to bring back Android\u0027s bars no longer changes the channel; swipe in the middle of the picture to change channel.",
-    "sourceCommit":  "78c56dc38f0b3045e2486884729718a65db5bab1"
+    "versionCode":  508523,
+    "versionName":  "0.19.46",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.46-508523/streammate-508523.apk",
+    "sha256":  "e8386c1ac00708372b101a42f8932404b763433f473b5725723c396addad7409",
+    "size":  9550319,
+    "notes":  "On Home, Continue watching now sits above all your favorites, including favorite movies and shows that are live or coming up. You can still move it.\n\nIn Library, the Recommended, Browse, Collections and Playlists bar is as wide as the bar above it and narrows with it on Browse. Playlists only shows when your server has playlists of that kind.\n\nPhones held sideways now get a layout made for it: a slim side menu that fits without scrolling, more posters per row, banners with their story beside the picture, and title pages that show Play without scrolling.",
+    "sourceCommit":  "a4093ad21ebe3483eace155ff7d3d8d534f45465"
 }
