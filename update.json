@@ -1,9 +1,9 @@
 {
-    "versionCode":  508523,
-    "versionName":  "0.19.46",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.46-508523/streammate-508523.apk",
-    "sha256":  "e8386c1ac00708372b101a42f8932404b763433f473b5725723c396addad7409",
-    "size":  9550319,
-    "notes":  "On Home, Continue watching now sits above all your favorites, including favorite movies and shows that are live or coming up. You can still move it.\n\nIn Library, the Recommended, Browse, Collections and Playlists bar is as wide as the bar above it and narrows with it on Browse. Playlists only shows when your server has playlists of that kind.\n\nPhones held sideways now get a layout made for it: a slim side menu that fits without scrolling, more posters per row, banners with their story beside the picture, and title pages that show Play without scrolling.",
-    "sourceCommit":  "a4093ad21ebe3483eace155ff7d3d8d534f45465"
+    "versionCode":  509524,
+    "versionName":  "0.19.47",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.47-509524/streammate-509524.apk",
+    "sha256":  "fe84ee869fa1955560d1dedffa876950519afe156a261f0db9fc17be22ee6208",
+    "size":  9550351,
+    "notes":  "On phones, the highlight behind the selected button in the bottom bar is wider, filling its whole space.",
+    "sourceCommit":  "42779f05353797d9ae85db37e821817ca4d19d5b"
 }
