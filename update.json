@@ -1,9 +1,9 @@
 {
-    "versionCode":  508224,
-    "versionName":  "0.19.44",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.44-508224/streammate-508224.apk",
-    "sha256":  "756ad8691691b473cbffa867e21b6fc826b18bea6f3728417a645f1af9f01190",
-    "size":  9411248,
-    "notes":  "A Plex movie or episode that sat paused for a few minutes now picks up again when you press play, instead of failing after about 15 seconds. Movies and Shows have a new Library choice with your media servers\u0027 own rows, every title A to Z under Browse with letters down the right edge, Collections and Playlists. On TV, press Right to reach the letters, Up and Down to choose one and OK to go there; the top of the page shows the focused title\u0027s details, story and wide art, and the art for nearby titles loads ahead. Letters with no titles are dimmed. Posters have slightly smaller rounded corners, section headings are bold and white, and Continue watching now sits above your favorite channels on Home. In Sports, the stadium background is redrawn, and a game\u0027s card now lists your local network stations, the teams\u0027 own cities first, with Show all when there are more than eight.",
-    "sourceCommit":  "8b782c0020cf774045cb0b349f3495bc2736b446"
+    "versionCode":  508380,
+    "versionName":  "0.19.45",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.19.45-508380/streammate-508380.apk",
+    "sha256":  "dcddd1f18b72e123880d76702ca913c17038d6cbf5bcb866a3107c27bbb9218a",
+    "size":  9550135,
+    "notes":  "Recordings are now saved as MP4 videos in your device\u0027s Movies/StreamMate folder, where your file manager and gallery can open them, and they stay if you uninstall the app. Recordings you already have are moved there and turned into MP4 too. On phones and tablets, a finished recording has a Share button, to send it to Drive, Quick Share or another app. On phones and tablets, swiping up from the bottom edge (or down from the top) of a full-screen channel to bring back Android\u0027s bars no longer changes the channel; swipe in the middle of the picture to change channel.",
+    "sourceCommit":  "78c56dc38f0b3045e2486884729718a65db5bab1"
 }
