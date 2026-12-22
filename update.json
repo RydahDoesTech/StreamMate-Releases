@@ -1,9 +1,9 @@
 {
-    "versionCode":  511046,
-    "versionName":  "0.21.3",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.21.3-511046/streammate-511046.apk",
-    "sha256":  "7c6e24b643d7f6bb53b839ebab5b075536992b64169ed7db22a5ed93cda88c0a",
-    "size":  9633375,
-    "notes":  "Trailers: movie and show pages have a trailer when there is one, played right in StreamMate. On phones, tap the play button on the picture; it opens in a window with a full-screen button. On TV it plays full screen.\n\nRequest for Plex: with your own Seerr or Overseerr server set up in Settings \u003e Connections, you can request movies and shows that aren\u0027t on your Plex server from Search, a title\u0027s page, Ways to watch or the player. Each profile signs in as itself, and child profiles can\u0027t send requests.\n\nMovie and show pages also have More like this, the next episode\u0027s date, and colors taken from the artwork, which you can turn off in Settings \u003e Appearance. What\u0027s playing stays in a corner while you look at them.\n\nA live movie shows your on-demand copies even when the guide leaves out its year.",
-    "sourceCommit":  "df54d6e8af9b5b696c89e1e1e9ce70bb15dd461d"
+    "versionCode":  511179,
+    "versionName":  "0.21.4",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.21.4-511179/streammate-511179.apk",
+    "sha256":  "59deb8caa9169ab355096d138d0ba48fdf47ef1fa598fe938fd2a159df094fbf",
+    "size":  9633419,
+    "notes":  "The Back button and the trailer play button on a movie or show\u0027s picture are easier to see now, on bright pictures as well as dark ones.\n\nAlso new in 0.21:\n\nTrailers: movie and show pages have a trailer when there is one, played right in StreamMate. On phones, tap the play button on the picture; it opens in a window with a full-screen button. On TV it plays full screen.\n\nRequest for Plex: with your own Seerr or Overseerr server set up in Settings \u003e Connections, you can request movies and shows that aren\u0027t on your Plex server from Search, a title\u0027s page, Ways to watch or the player. Each profile signs in as itself, and child profiles can\u0027t send requests.\n\nMovie and show pages also have More like this, the next episode\u0027s date, and colors taken from the artwork, which you can turn off in Settings \u003e Appearance. What\u0027s playing stays in a corner while you look at them.\n\nA live movie shows your on-demand copies even when the guide leaves out its year.",
+    "sourceCommit":  "818cc5c2c8c3e650a5278de600f80897a904c8c8"
 }
