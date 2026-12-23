@@ -1,9 +1,9 @@
 {
-    "versionCode":  511600,
-    "versionName":  "0.21.7",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.21.7-511600/streammate-511600.apk",
-    "sha256":  "d0e8c2233672e8591b7cba58674b77cce6b09639af9578c8d620ec1972c280f6",
-    "size":  9670766,
-    "notes":  "Requests for Plex: you can sign in to Seerr with an email and password, for anyone who has those instead of a Plex account. On a TV, scan the code with a phone and type them there, or type them with the remote. A Plex Home profile without a Plex account of its own is taken straight to it. It\u0027s in Settings \u003e Connections.\n\nThe keyboard no longer covers what you\u0027re typing in Settings, when adding a provider or in pop-ups.\n\nOn a TV, the keyboard no longer opens when the remote only passes over a text field. Press OK on it to type.",
-    "sourceCommit":  "dc37bcb11ff2129cde0d71355c6138fe0fc4c3a9"
+    "versionCode":  512227,
+    "versionName":  "0.22.0",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.22.0-512227/streammate-512227.apk",
+    "sha256":  "70fe228bf0292011208d22b9f974cd081774a195e2c2d6c8d7a87c0e0aed532e",
+    "size":  9729884,
+    "notes":  "Use a phone as the TV\u0027s remote. On the TV, turn it on in Settings \u003e Remote control and scan the code: the phone gets arrows, OK, Back, play, channels, volume and numbers, and a box to type a search on the phone. It works on the same Wi-Fi while StreamMate is open on the TV, and can be kept in StreamMate on the phone, under Settings \u003e TV remote.\n\nAdding a provider on a TV: scan the code with a phone and type or paste the login there.\n\nMy requests: see what you\u0027ve asked for through Seerr and where it stands, and cancel one that\u0027s still waiting. If you manage Seerr, approve or decline other people\u0027s requests there too. StreamMate tells you when something you asked for is ready to watch. It\u0027s in Settings \u003e Connections.\n\nPick for me, on Movies and Shows: can\u0027t decide? It picks something you haven\u0027t started, from everything or one category.\n\nMovies, Shows and Continue watching load faster with a big library.\n\nGoing back from a title returns you to where you were on Home, Movies, Shows and Library.\n\nThe keyboard gets out of the way when you scroll search results, or press its Search key.\n\nThe start-up screen is light when StreamMate is.\n\nOn a TV, the remote can reach Show password when adding a provider, and Left in the search box goes back to the microphone.",
+    "sourceCommit":  "90b33d60d1e6bfae908ecb66dd05f3723ef8c6c1"
 }
