@@ -1,9 +1,9 @@
 {
-    "versionCode":  511179,
-    "versionName":  "0.21.4",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.21.4-511179/streammate-511179.apk",
-    "sha256":  "59deb8caa9169ab355096d138d0ba48fdf47ef1fa598fe938fd2a159df094fbf",
-    "size":  9633419,
-    "notes":  "The Back button and the trailer play button on a movie or show\u0027s picture are easier to see now, on bright pictures as well as dark ones.\n\nAlso new in 0.21:\n\nTrailers: movie and show pages have a trailer when there is one, played right in StreamMate. On phones, tap the play button on the picture; it opens in a window with a full-screen button. On TV it plays full screen.\n\nRequest for Plex: with your own Seerr or Overseerr server set up in Settings \u003e Connections, you can request movies and shows that aren\u0027t on your Plex server from Search, a title\u0027s page, Ways to watch or the player. Each profile signs in as itself, and child profiles can\u0027t send requests.\n\nMovie and show pages also have More like this, the next episode\u0027s date, and colors taken from the artwork, which you can turn off in Settings \u003e Appearance. What\u0027s playing stays in a corner while you look at them.\n\nA live movie shows your on-demand copies even when the guide leaves out its year.",
-    "sourceCommit":  "818cc5c2c8c3e650a5278de600f80897a904c8c8"
+    "versionCode":  511225,
+    "versionName":  "0.21.5",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.21.5-511225/streammate-511225.apk",
+    "sha256":  "ceda1fb0c8db8da212887e73914da14cf2d6afb9f1549d5401dd06eef31d4c38",
+    "size":  9649995,
+    "notes":  "An actor\u0027s page: the movies and shows they\u0027re known for can be opened now, also when you don\u0027t have them, to read about them and request them for Plex.\n\nThe page for requesting a movie or show has its cast now, with who directed or created it and its rating.\n\nOn phones and tablets, scrolling down a movie or show\u0027s page fades its picture away behind the title.\n\nThe Back button and the trailer play button are easier to see on any picture, and Back no longer sits on top of the clock on an actor\u0027s page. In light mode the clock and battery are readable again on these pages.\n\nAlso new in 0.21:\n\nTrailers: movie and show pages have a trailer when there is one, played right in StreamMate. On phones, tap the play button on the picture; it opens in a window with a full-screen button. On TV it plays full screen.\n\nRequest for Plex: with your own Seerr or Overseerr server set up in Settings \u003e Connections, you can request movies and shows that aren\u0027t on your Plex server from Search, a title\u0027s page, Ways to watch or the player. Each profile signs in as itself, and child profiles can\u0027t send requests.\n\nMovie and show pages also have More like this, the next episode\u0027s date, and colors taken from the artwork, which you can turn off in Settings \u003e Appearance. What\u0027s playing stays in a corner while you look at them.\n\nA live movie shows your on-demand copies even when the guide leaves out its year.",
+    "sourceCommit":  "b949db49f698c9938b32e6510185301f8f150122"
 }
