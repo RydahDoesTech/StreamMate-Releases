@@ -1,9 +1,9 @@
 {
-    "versionCode":  511424,
-    "versionName":  "0.21.6",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.21.6-511424/streammate-511424.apk",
-    "sha256":  "e9642e453ae3b297d270cb705b824a50c9986496a2e0f2165f0df77db6d2ddf2",
-    "size":  9650123,
-    "notes":  "Requests for Plex are set up once now: the Seerr address and each profile\u0027s sign-in go to your other devices along with your providers, encrypted with your sync password. It needs Include providers turned on in Settings \u003e Backup.\n\nTablets and unfolded phones have the trailer button on the picture too, as phones do.\n\nThe trailer button no longer shows a faint square around it as you start to scroll.",
-    "sourceCommit":  "da1ae648489b624bdef953ef41ff1acd6ef1fbb7"
+    "versionCode":  511600,
+    "versionName":  "0.21.7",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.21.7-511600/streammate-511600.apk",
+    "sha256":  "d0e8c2233672e8591b7cba58674b77cce6b09639af9578c8d620ec1972c280f6",
+    "size":  9670766,
+    "notes":  "Requests for Plex: you can sign in to Seerr with an email and password, for anyone who has those instead of a Plex account. On a TV, scan the code with a phone and type them there, or type them with the remote. A Plex Home profile without a Plex account of its own is taken straight to it. It\u0027s in Settings \u003e Connections.\n\nThe keyboard no longer covers what you\u0027re typing in Settings, when adding a provider or in pop-ups.\n\nOn a TV, the keyboard no longer opens when the remote only passes over a text field. Press OK on it to type.",
+    "sourceCommit":  "dc37bcb11ff2129cde0d71355c6138fe0fc4c3a9"
 }
