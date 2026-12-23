@@ -1,9 +1,9 @@
 {
-    "versionCode":  512227,
-    "versionName":  "0.22.0",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.22.0-512227/streammate-512227.apk",
-    "sha256":  "70fe228bf0292011208d22b9f974cd081774a195e2c2d6c8d7a87c0e0aed532e",
-    "size":  9729884,
-    "notes":  "Use a phone as the TV\u0027s remote. On the TV, turn it on in Settings \u003e Remote control and scan the code: the phone gets arrows, OK, Back, play, channels, volume and numbers, and a box to type a search on the phone. It works on the same Wi-Fi while StreamMate is open on the TV, and can be kept in StreamMate on the phone, under Settings \u003e TV remote.\n\nAdding a provider on a TV: scan the code with a phone and type or paste the login there.\n\nMy requests: see what you\u0027ve asked for through Seerr and where it stands, and cancel one that\u0027s still waiting. If you manage Seerr, approve or decline other people\u0027s requests there too. StreamMate tells you when something you asked for is ready to watch. It\u0027s in Settings \u003e Connections.\n\nPick for me, on Movies and Shows: can\u0027t decide? It picks something you haven\u0027t started, from everything or one category.\n\nMovies, Shows and Continue watching load faster with a big library.\n\nGoing back from a title returns you to where you were on Home, Movies, Shows and Library.\n\nThe keyboard gets out of the way when you scroll search results, or press its Search key.\n\nThe start-up screen is light when StreamMate is.\n\nOn a TV, the remote can reach Show password when adding a provider, and Left in the search box goes back to the microphone.",
-    "sourceCommit":  "90b33d60d1e6bfae908ecb66dd05f3723ef8c6c1"
+    "versionCode":  512374,
+    "versionName":  "0.22.1",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.22.1-512374/streammate-512374.apk",
+    "sha256":  "c7101257f9ef4184b4ccae9f65de30a7af830589c4257e6ca07f21ee722db215",
+    "size":  9730012,
+    "notes":  "On a phone held sideways, Home, Movies and Shows start higher up the screen, so more of the first row under the banner shows, and the banner\u0027s picture reaches the edge of the screen on the camera side. A movie or show\u0027s page has a layout made for it: the picture on the right, and the title, story, Play and the other buttons together on the left. Tap the story to read all of it.",
+    "sourceCommit":  "2488876f1c5177ba5172e12da567e57cee6054bb"
 }
