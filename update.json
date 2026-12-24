@@ -1,9 +1,9 @@
 {
-    "versionCode":  512751,
-    "versionName":  "0.22.3",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.22.3-512751/streammate-512751.apk",
-    "sha256":  "41b17b430ebade1ea6fcf5ab06a372633a5caa1643ce9decab115edfafdf938b",
-    "size":  9730232,
-    "notes":  "Unfolded phones and tablets, held wide: a movie or show\u0027s page has its picture on the right with the title, story and buttons beside it, so the cast and episodes are in reach without as much scrolling.\n\nCast \u0026 crew shows on many more movies and shows: when your provider doesn\u0027t list who\u0027s in a title, StreamMate looks it up on TMDB, with photos.\n\nThe \"Refreshing\" message is frosted glass like the rest of the app, or see-through black where blur isn\u0027t available.",
-    "sourceCommit":  "c9dd1bc1496af6b07e22bfbefc2fc74dc55957ed"
+    "versionCode":  513226,
+    "versionName":  "0.23.0",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.23.0-513226/streammate-513226.apk",
+    "sha256":  "51e3b43de62d982a86b3eba72d4af75af55b839b2df0bc2da4aa707ad81150ba",
+    "size":  7396673,
+    "notes":  "- Night sound: quieter explosions and music, clearer voices. It\u0027s with the player\u0027s sound settings, and in Settings \u003e Playback \u0026 audio.\n- Find subtitles: when a movie or episode on your Plex server has none, or not in your language, your server can look for some. It\u0027s under Audio \u0026 subtitles while it plays.\n- By streaming service: Movies and Shows get a row for Netflix, Prime Video and others, with what your providers have from each. Pick yours in Settings \u003e Interests \u0026 discovery.\n- Lighter updates: when only the guide has run out, only the guide is fetched, and only what changed is saved. Updates also run on Wi-Fi while StreamMate is closed, so it\u0027s ready when you open it.\n- Brightness and volume by swiping: on movies and shows, swipe up or down on the left side for brightness, the right for volume. Live TV can have it too, in Settings \u003e Playback \u0026 audio.\n- Pure black: a black theme for dark pages, in Settings \u003e Appearance.\n- TV screensaver: artwork of the movies and shows you have, with the time. Press OK to open the one on screen. Set it up in Settings \u003e Appearance, on TVs that allow screensavers from apps.\n- Storage: Settings \u003e Storage shows what StreamMate takes up, and clears saved pictures. The app itself is smaller too.",
+    "sourceCommit":  "8582d6e72e64d0edf7dbeb7ef66641216979ab5a"
 }
