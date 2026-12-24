@@ -1,9 +1,9 @@
 {
-    "versionCode":  512676,
-    "versionName":  "0.22.2",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.22.2-512676/streammate-512676.apk",
-    "sha256":  "2bc23cbbbd3fec85066203d4e4069cc1fa1c26383c4fee1a7066ac2ef4ad13d6",
-    "size":  9730080,
-    "notes":  "Held sideways, a folded phone\u0027s cover screen gets the same layout as other phones: Home, Movies and Shows start higher up, and a movie or show\u0027s page has its picture on the right with the title, story and buttons beside it.\n\nOn any phone held sideways, a title\u0027s story is easier to read over a bright picture.",
-    "sourceCommit":  "35fbcabc2508e8c70620978529eadd53bb7a4f92"
+    "versionCode":  512751,
+    "versionName":  "0.22.3",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.22.3-512751/streammate-512751.apk",
+    "sha256":  "41b17b430ebade1ea6fcf5ab06a372633a5caa1643ce9decab115edfafdf938b",
+    "size":  9730232,
+    "notes":  "Unfolded phones and tablets, held wide: a movie or show\u0027s page has its picture on the right with the title, story and buttons beside it, so the cast and episodes are in reach without as much scrolling.\n\nCast \u0026 crew shows on many more movies and shows: when your provider doesn\u0027t list who\u0027s in a title, StreamMate looks it up on TMDB, with photos.\n\nThe \"Refreshing\" message is frosted glass like the rest of the app, or see-through black where blur isn\u0027t available.",
+    "sourceCommit":  "c9dd1bc1496af6b07e22bfbefc2fc74dc55957ed"
 }
