@@ -1,9 +1,9 @@
 {
-    "versionCode":  513226,
-    "versionName":  "0.23.0",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.23.0-513226/streammate-513226.apk",
-    "sha256":  "51e3b43de62d982a86b3eba72d4af75af55b839b2df0bc2da4aa707ad81150ba",
-    "size":  7396673,
-    "notes":  "- Night sound: quieter explosions and music, clearer voices. It\u0027s with the player\u0027s sound settings, and in Settings \u003e Playback \u0026 audio.\n- Find subtitles: when a movie or episode on your Plex server has none, or not in your language, your server can look for some. It\u0027s under Audio \u0026 subtitles while it plays.\n- By streaming service: Movies and Shows get a row for Netflix, Prime Video and others, with what your providers have from each. Pick yours in Settings \u003e Interests \u0026 discovery.\n- Lighter updates: when only the guide has run out, only the guide is fetched, and only what changed is saved. Updates also run on Wi-Fi while StreamMate is closed, so it\u0027s ready when you open it.\n- Brightness and volume by swiping: on movies and shows, swipe up or down on the left side for brightness, the right for volume. Live TV can have it too, in Settings \u003e Playback \u0026 audio.\n- Pure black: a black theme for dark pages, in Settings \u003e Appearance.\n- TV screensaver: artwork of the movies and shows you have, with the time. Press OK to open the one on screen. Set it up in Settings \u003e Appearance, on TVs that allow screensavers from apps.\n- Storage: Settings \u003e Storage shows what StreamMate takes up, and clears saved pictures. The app itself is smaller too.",
-    "sourceCommit":  "8582d6e72e64d0edf7dbeb7ef66641216979ab5a"
+    "versionCode":  514144,
+    "versionName":  "0.23.1",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.23.1-514144/streammate-514144.apk",
+    "sha256":  "a4747a87b47b934b5d4ae010c6cf75606e0d98446a4981da47cfe1af75da4de7",
+    "size":  7396733,
+    "notes":  "- On a TV, Home starts on the banner at the top each time StreamMate opens. It could start on the poster you were last on, such as one in Continue watching.",
+    "sourceCommit":  "dca328f1e72ff743d9ee897cadeb724c3ec6ec47"
 }
