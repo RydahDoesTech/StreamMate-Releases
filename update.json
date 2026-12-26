@@ -1,9 +1,9 @@
 {
-    "versionCode":  514144,
-    "versionName":  "0.23.1",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.23.1-514144/streammate-514144.apk",
-    "sha256":  "a4747a87b47b934b5d4ae010c6cf75606e0d98446a4981da47cfe1af75da4de7",
-    "size":  7396733,
-    "notes":  "- On a TV, Home starts on the banner at the top each time StreamMate opens. It could start on the poster you were last on, such as one in Continue watching.",
-    "sourceCommit":  "dca328f1e72ff743d9ee897cadeb724c3ec6ec47"
+    "versionCode":  516913,
+    "versionName":  "0.23.2",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.23.2-516913/streammate-516913.apk",
+    "sha256":  "d25a79d9dc1a907b6b5a3198bfad2494239a49b0c2d0f047b1d82f2eced82a91",
+    "size":  7396773,
+    "notes":  "- Sports: on TVs, tablets and foldables, the league is centered above the score on each game, in line with LIVE.",
+    "sourceCommit":  "bcec95ef0699719ac2f9194a879bddd3d5cf8ca0"
 }
