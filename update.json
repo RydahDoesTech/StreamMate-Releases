@@ -1,9 +1,9 @@
 {
-    "versionCode":  516913,
-    "versionName":  "0.23.2",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.23.2-516913/streammate-516913.apk",
-    "sha256":  "d25a79d9dc1a907b6b5a3198bfad2494239a49b0c2d0f047b1d82f2eced82a91",
-    "size":  7396773,
-    "notes":  "- Sports: on TVs, tablets and foldables, the league is centered above the score on each game, in line with LIVE.",
-    "sourceCommit":  "bcec95ef0699719ac2f9194a879bddd3d5cf8ca0"
+    "versionCode":  517073,
+    "versionName":  "0.24.0",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.24.0-517073/streammate-517073.apk",
+    "sha256":  "4e3e6cc48ebcc760ee5b344c64c3c8f203789a23b728e2f9e61f8586b1ef0463",
+    "size":  7396933,
+    "notes":  "- Cast from a title\u0027s page: on phones, tablets and foldables, movies and shows have a cast button at the top right. Pick a TV first, then Play starts it there.\n- The cast list shows only devices with a screen, not speakers.\n- A cleaner title page on phones, tablets and foldables: on an upright phone, Play is full width with Start over in the row below it. The details are easier to read and the cast photos are bigger.\n- Cast \u0026 crew: tap the heading to see everyone.",
+    "sourceCommit":  "fabf7f28f56ef823cbf5f198e09851350281621a"
 }
