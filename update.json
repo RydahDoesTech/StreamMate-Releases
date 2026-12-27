@@ -1,9 +1,9 @@
 {
-    "versionCode":  517073,
-    "versionName":  "0.24.0",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.24.0-517073/streammate-517073.apk",
-    "sha256":  "4e3e6cc48ebcc760ee5b344c64c3c8f203789a23b728e2f9e61f8586b1ef0463",
-    "size":  7396933,
-    "notes":  "- Cast from a title\u0027s page: on phones, tablets and foldables, movies and shows have a cast button at the top right. Pick a TV first, then Play starts it there.\n- The cast list shows only devices with a screen, not speakers.\n- A cleaner title page on phones, tablets and foldables: on an upright phone, Play is full width with Start over in the row below it. The details are easier to read and the cast photos are bigger.\n- Cast \u0026 crew: tap the heading to see everyone.",
-    "sourceCommit":  "fabf7f28f56ef823cbf5f198e09851350281621a"
+    "versionCode":  517104,
+    "versionName":  "0.25.0",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.25.0-517104/streammate-517104.apk",
+    "sha256":  "eca6efc6c2010ca61994bad87bb8515aa1ba57e850432afe97c8278f125ae068",
+    "size":  7414314,
+    "notes":  "- The code for using a phone as the TV\u0027s remote opens StreamMate on phones that have it, instead of the browser. Update StreamMate on both the TV and the phone.\n- With the TV remote open, your phone\u0027s volume buttons change the TV\u0027s volume.\n- TV remote button for Quick Settings: add it in Settings \u003e TV remote on your phone, and open the remote from anywhere.",
+    "sourceCommit":  "df100c55f5f281616f1dd2e408b4d671293f64a1"
 }
