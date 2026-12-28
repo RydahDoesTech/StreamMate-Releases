@@ -1,9 +1,9 @@
 {
-    "versionCode":  517765,
-    "versionName":  "0.26.0",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.26.0-517765/streammate-517765.apk",
-    "sha256":  "643e69005f740f21e4aae194c5eef42727fe53d53236a7d1c42d256c43e09305",
-    "size":  7430962,
-    "notes":  "- Rewind live TV: go back on any channel, even without catch-up. Turn it on in Settings \u003e Playback \u0026 audio, then use Back 10 seconds in the player or your remote\u0027s rewind button.\n- Record from catch-up: save a show that has already aired. Pick it in the guide, on channels with catch-up.\n- Watching and recording the same channel takes one connection to your provider when that\u0027s all it allows.\n- A recording can be watched while it\u0027s still going, and keeps playing as more is recorded.\n- Sleep timer: it\u0027s in the player\u0027s options now, and can stop when the show, movie or episode ends.\n- Providers: see when your subscription expires, on Xtream Codes logins.\n- On phones with the light theme, the name of the show playing in Live TV is easy to read again.",
-    "sourceCommit":  "7147f11459a286058f59086c0073969c9317c64d"
+    "versionCode":  519807,
+    "versionName":  "0.26.1",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.26.1-519807/streammate-519807.apk",
+    "sha256":  "a32bf1257349fdafc4247722db3af2d095a5460c19c471866f7405917dc41607",
+    "size":  7447634,
+    "notes":  "- Rewind live TV: when you leave StreamMate while a channel is on, it stops downloading after 5 minutes, or after 30 if you had paused it. You can still pick up where you were.\n- Rewind live TV: after you\u0027ve been away, the player says how far behind live you are.\n- Rewind live TV: a channel whose own clock jumps, as when its broadcaster restarts something, plays on instead of stopping.\n- Rewind live TV: anything left on the device after StreamMate was cut off is deleted the next time it starts.\n- Top 10 and streaming service rows: pressing a title offers every copy you have. Your own server\u0027s copy could be missing, in a large library or when it named a slightly different year.\n- Top 10 movies: a film your server has under its American name, such as Harry Potter and the Sorcerer\u0027s Stone, is found too.",
+    "sourceCommit":  "48f37dd289a14d4e837c692de6c3399567a5770e"
 }
