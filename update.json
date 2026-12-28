@@ -1,9 +1,9 @@
 {
-    "versionCode":  517104,
-    "versionName":  "0.25.0",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.25.0-517104/streammate-517104.apk",
-    "sha256":  "eca6efc6c2010ca61994bad87bb8515aa1ba57e850432afe97c8278f125ae068",
-    "size":  7414314,
-    "notes":  "- The code for using a phone as the TV\u0027s remote opens StreamMate on phones that have it, instead of the browser. Update StreamMate on both the TV and the phone.\n- With the TV remote open, your phone\u0027s volume buttons change the TV\u0027s volume.\n- TV remote button for Quick Settings: add it in Settings \u003e TV remote on your phone, and open the remote from anywhere.",
-    "sourceCommit":  "df100c55f5f281616f1dd2e408b4d671293f64a1"
+    "versionCode":  517765,
+    "versionName":  "0.26.0",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.26.0-517765/streammate-517765.apk",
+    "sha256":  "643e69005f740f21e4aae194c5eef42727fe53d53236a7d1c42d256c43e09305",
+    "size":  7430962,
+    "notes":  "- Rewind live TV: go back on any channel, even without catch-up. Turn it on in Settings \u003e Playback \u0026 audio, then use Back 10 seconds in the player or your remote\u0027s rewind button.\n- Record from catch-up: save a show that has already aired. Pick it in the guide, on channels with catch-up.\n- Watching and recording the same channel takes one connection to your provider when that\u0027s all it allows.\n- A recording can be watched while it\u0027s still going, and keeps playing as more is recorded.\n- Sleep timer: it\u0027s in the player\u0027s options now, and can stop when the show, movie or episode ends.\n- Providers: see when your subscription expires, on Xtream Codes logins.\n- On phones with the light theme, the name of the show playing in Live TV is easy to read again.",
+    "sourceCommit":  "7147f11459a286058f59086c0073969c9317c64d"
 }
