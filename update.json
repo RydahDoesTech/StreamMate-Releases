@@ -1,9 +1,9 @@
 {
-    "versionCode":  519807,
-    "versionName":  "0.26.1",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.26.1-519807/streammate-519807.apk",
-    "sha256":  "a32bf1257349fdafc4247722db3af2d095a5460c19c471866f7405917dc41607",
-    "size":  7447634,
-    "notes":  "- Rewind live TV: when you leave StreamMate while a channel is on, it stops downloading after 5 minutes, or after 30 if you had paused it. You can still pick up where you were.\n- Rewind live TV: after you\u0027ve been away, the player says how far behind live you are.\n- Rewind live TV: a channel whose own clock jumps, as when its broadcaster restarts something, plays on instead of stopping.\n- Rewind live TV: anything left on the device after StreamMate was cut off is deleted the next time it starts.\n- Top 10 and streaming service rows: pressing a title offers every copy you have. Your own server\u0027s copy could be missing, in a large library or when it named a slightly different year.\n- Top 10 movies: a film your server has under its American name, such as Harry Potter and the Sorcerer\u0027s Stone, is found too.",
-    "sourceCommit":  "48f37dd289a14d4e837c692de6c3399567a5770e"
+    "versionCode":  520371,
+    "versionName":  "0.26.2",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.26.2-520371/streammate-520371.apk",
+    "sha256":  "a047f71ff36546a8805104d6b0db93859a97282ee7538eb2e8f507408f5a673e",
+    "size":  7447926,
+    "notes":  "- Remote control: rewind and fast forward can go on any button, as jumps of 10 or 30 seconds, or going on until you stop it.\n- The remote\u0027s RW and FF buttons now go back and forward in live TV and catch-up: press for 10 seconds, or hold to keep going, faster the longer you hold. If you had given them another job, they keep it. Showing the next or previous channel is still on Pg+ and Pg-.\n- Rewind live TV: turning it on works for the channel you\u0027re already watching, too. It used to wait until you changed channel.\n- Rewinding past what\u0027s kept on the device carries on in catch-up, on channels that have it, from where you were.\n- Catch-up plays, and can be skipped through, with providers that allow one stream at a time and are slow to notice that the last one ended.",
+    "sourceCommit":  "608294a13583d306d767a363debac09ff6578d7b"
 }
