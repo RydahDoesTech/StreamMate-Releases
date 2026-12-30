@@ -1,9 +1,9 @@
 {
-    "versionCode":  522636,
-    "versionName":  "0.29.0",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.29.0-522636/streammate-522636.apk",
-    "sha256":  "2f6c88b930b2adeae1590f5eb2b26b65715e212384d263fd908984ea4c8e4fe3",
-    "size":  7646318,
-    "notes":  "- Choose countries: if your provider has channels for dozens of countries, keep only the ones you want. It\u0027s under Countries on the provider\u0027s card in Settings \u003e Providers. The rest are hidden everywhere, except your favorites, and so are categories your provider adds for them later.\n- Channels with no guide get one when StreamMate finds the same channel in your provider\u0027s guide under another name. The provider\u0027s card shows how many of your channels have a guide.\n- Extra guide links: add one or more XMLTV links to fill in the channels your provider\u0027s guide leaves out. It works with Xtream Codes logins and playlists, under Edit on the provider\u0027s card.\n- Game channels show up in the guide: when a channel\u0027s name says what\u0027s on and when, like \"NFL 04: Bills vs Jets 8:20 PM ET\", the game is in the guide at that time. With an Xtream Codes login, StreamMate checks for new names every couple of hours while you use it.\n- Channels that play one show around the clock, like \"24/7 Seinfeld\", show that show\u0027s logo, year, genres and description in the player, even when they have no guide.\n- Manage categories has a search, and can show or hide everything it finds at once.\n- With a remote, closing a pop-up opened from Settings puts you back on the button you opened it from.\n- Channels in hidden categories no longer come up in Search, unless they\u0027re favorites.\n- Google Drive share links work for playlists and guides, and a link that opens a web page instead of the file now says so.",
-    "sourceCommit":  "e8273919d0bba1400cf82daeb525ef84cf60eb10"
+    "versionCode":  522706,
+    "versionName":  "0.29.1",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.29.1-522706/streammate-522706.apk",
+    "sha256":  "123289393b6a135310d03e5e00391971a7d945cc1cb10f5b731b7e243aca84be",
+    "size":  7646446,
+    "notes":  "- When you pick a show that\u0027s on live TV, channels that play it around the clock, like \"24/7 Family Guy\", are in the list too, even when they have no guide.\n- Movies and Shows have one bar near the top again, in place of the buttons that repeated it. Discover is the page as you know it, and On now, Coming up, On demand and Library open right under the bar.\n- My list shows a favorite show\u0027s 24/7 channel when the guide doesn\u0027t have it on anywhere.",
+    "sourceCommit":  "4bad28dd3601b237d8b5127c9f5b13721c93a5ad"
 }
