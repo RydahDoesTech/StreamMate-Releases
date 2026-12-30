@@ -1,9 +1,9 @@
 {
-    "versionCode":  521552,
-    "versionName":  "0.27.2",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.27.2-521552/streammate-521552.apk",
-    "sha256":  "f5de283a5593c1440741e5ad709d9a5fd37e6bde82ae1bbf6bee144d26e6859b",
-    "size":  7579750,
-    "notes":  "- Backup server: if your provider gave you a second address, add it in Settings \u003e Providers, under Edit. When the main server stops answering, StreamMate switches to the backup by itself, for channels, movies, the guide and recordings, and goes back when the main one answers again. Your favorites stay as they are, and the provider\u0027s card says which one is in use. It\u0027s for Xtream Codes logins, and optional.\n- TV remote: when live TV is behind or paused, OK brings up the buttons with the remote already on them, so Left and Right move between them and OK presses the one you\u0027re on. Left and Right still go back and forward in the video while the buttons are away.",
-    "sourceCommit":  "95d940c980214c16e7696e766f6f50db2487f803"
+    "versionCode":  521725,
+    "versionName":  "0.27.3",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.27.3-521725/streammate-521725.apk",
+    "sha256":  "34117b76d0d5f7e69fd2e85f68d7e9215caa75e602bd1236053d09364b2fb9b2",
+    "size":  7579950,
+    "notes":  "- Forgot PIN? on the PIN screen: on a phone or tablet, confirm it\u0027s you with your fingerprint or screen lock, then choose a new PIN. Your locked channels stay locked. It works for the locked channels\u0027 PIN and the parent PIN, and with Sync between devices on, the new PIN reaches your TV too. It isn\u0027t offered while a child\u0027s profile is in use.\n- Fixed: with thousands of channels, StreamMate could close by itself when the channel list changed while it was being read, such as during a provider update or when you hid a category.",
+    "sourceCommit":  "8fc693870bafb27119162896ac47e782ebc993ab"
 }
