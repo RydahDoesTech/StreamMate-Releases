@@ -1,9 +1,9 @@
 {
-    "versionCode":  521155,
-    "versionName":  "0.27.0",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.27.0-521155/streammate-521155.apk",
-    "sha256":  "4912f5ef31d2e1c0029120f769e70f287345b1e3382208133da22bdea50cbfff",
-    "size":  7563098,
-    "notes":  "- Your favorites follow you to a new provider: once its channels load, StreamMate looks for your favorite channels there, even when they\u0027re named differently, and shows you the list. Uncheck any you don\u0027t want, then add the rest in one go. It also suggests related channels, like ESPN2 if you have ESPN, and ones you\u0027ve watched lately.\n- Look again whenever you like with Find favorites, on the provider\u0027s card in Settings \u003e Providers.\n- When you delete a provider, or change its login to another service, StreamMate remembers which channels were your favorites so the next one can bring them back.\n- Channel guides: pick which guide a channel uses, for one that shows no programs or the wrong ones. Hold OK on the channel (or press and hold it), then Edit channel, then Change guide. The closest names come first, and your choice stays when the provider updates and syncs to your other devices.\n- When this device can\u0027t play a channel\u0027s or movie\u0027s sound or picture, StreamMate now says so, with the format\u0027s name, instead of just playing without it. Movies and shows from your media server are converted by the server instead.\n- Open in another app: send the channel you\u0027re watching to another video app on your device, from the channel\u0027s options or a remote button. For your provider\u0027s movies and shows, it\u0027s in the playback settings.\n- Channels with DASH and RTSP links play now. Opening one could close the app.",
-    "sourceCommit":  "582eb2b660f88a18a2df16fdcf5d6bbb74539e6c"
+    "versionCode":  521439,
+    "versionName":  "0.27.1",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.27.1-521439/streammate-521439.apk",
+    "sha256":  "b60ce4505a421e8b996cf75a6145fa89b431ced73c0464510542d08e10310940",
+    "size":  7563154,
+    "notes":  "- On a TV, a big icon in the middle of the picture shows what your remote did. Pause stays up for as long as it\u0027s paused; play, rewind and fast forward show for a moment, with how far you jumped. It works on live TV, movies and shows.",
+    "sourceCommit":  "476816f679a328fb4e7d3f51d6fdfd91d78d027a"
 }
