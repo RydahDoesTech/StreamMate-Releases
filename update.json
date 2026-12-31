@@ -1,9 +1,9 @@
 {
-    "versionCode":  523135,
-    "versionName":  "0.31.1",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.31.1-523135/streammate-523135.apk",
-    "sha256":  "88e22e30a1b88d6aeffc4b8c4260f26194d24a5dc972b1cf3151fbaa504113a1",
-    "size":  7680138,
-    "notes":  "- StreamMate uses much less memory with big providers. On TV boxes it could freeze, go black and close by itself when memory ran out.\n- Switching profiles and adding favorites no longer make the app stall while it unlocks saved keys again and again.\n- Cleaner channel and category names: \"4K: TNT Sports ᵁ ³⁸⁴⁰ᴾ\" is just TNT Sports, and the category \"US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ\" is just Kids. A country, 4K, VIP or Backup stays after the name only where it helps tell them apart. Channels you already have change right away, and more of them can find their guide at the next update. To see your provider\u0027s own names, turn off Tidy names in Settings.\n- Categories you rename on your TV show your name for them on phones and tablets too.\n- On a TV, pressing Right while the player\u0027s controls show starts on the first button, Live, instead of skipping to Pause.",
-    "sourceCommit":  "55adedac1e49c5863e017eb2e041ca90e3e955fc"
+    "versionCode":  523262,
+    "versionName":  "0.32.0",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.32.0-523262/streammate-523262.apk",
+    "sha256":  "717f95db01de1e52b9151d96edbf891546c5808538c914aae56e66c170347a3d",
+    "size":  7729566,
+    "notes":  "- A TV Guide category for each country, first in Live TV: one row for each channel, sorted into local stations, sports, news, kids, entertainment, movies and music, the best known first. It works with any provider.\n- Each row plays the best copy your providers have. The others are under Streams while you watch.\n- Local stations are your city\u0027s, going by your favorites or your time zone. Pick another city in Settings \u003e TV guide.\n- Similar categories are shown as one: \"Kids HD\" and \"Kids RAW\" are just \"Kids\". Your provider\u0027s own categories are a press away, at the end of the list.\n- Event channels show only while something is on or coming up. All channels still has every one.\n- Channel in the wrong place? Hold it, then Edit channel \u003e Move in TV Guide.",
+    "sourceCommit":  "7fec1a0afb12dcd88253e891bfb6a7be653a9676"
 }
