@@ -1,9 +1,9 @@
 {
-    "versionCode":  523262,
-    "versionName":  "0.32.0",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.32.0-523262/streammate-523262.apk",
-    "sha256":  "717f95db01de1e52b9151d96edbf891546c5808538c914aae56e66c170347a3d",
-    "size":  7729566,
-    "notes":  "- A TV Guide category for each country, first in Live TV: one row for each channel, sorted into local stations, sports, news, kids, entertainment, movies and music, the best known first. It works with any provider.\n- Each row plays the best copy your providers have. The others are under Streams while you watch.\n- Local stations are your city\u0027s, going by your favorites or your time zone. Pick another city in Settings \u003e TV guide.\n- Similar categories are shown as one: \"Kids HD\" and \"Kids RAW\" are just \"Kids\". Your provider\u0027s own categories are a press away, at the end of the list.\n- Event channels show only while something is on or coming up. All channels still has every one.\n- Channel in the wrong place? Hold it, then Edit channel \u003e Move in TV Guide.",
-    "sourceCommit":  "7fec1a0afb12dcd88253e891bfb6a7be653a9676"
+    "versionCode":  523902,
+    "versionName":  "0.33.0",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.33.0-523902/streammate-523902.apk",
+    "sha256":  "6c0ae7d93d2a2bd1b6ac85d61e1c8d47ba9b39c8e21945374015c0e552a24561",
+    "size":  7729702,
+    "notes":  "- The sections in TV Guide categories go A to Z. For your own order, use Settings \u003e TV guide \u003e Section order, or hold OK on the category on a TV.\n- More channels show what\u0027s on: one without a guide uses the guide of its other copies, like \"ESPN HD\" for \"ESPN RAW\".\n- Guides that only repeat a channel\u0027s name make way for one with real shows, when there is one.\n- Tabs and buttons on Movies, Shows, Sports and other pages have a capital on every word.",
+    "sourceCommit":  "c01591fd6abb3820cdc1d0f6e0c1685ee192279d"
 }
