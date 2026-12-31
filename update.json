@@ -1,9 +1,9 @@
 {
-    "versionCode":  522813,
-    "versionName":  "0.30.0",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.30.0-522813/streammate-522813.apk",
-    "sha256":  "93dc93d297ad63754d8d50f0479e5a3aa5cdc6028300856f95c03eb1f4f60076",
-    "size":  7663066,
-    "notes":  "- On demand has one button for categories in place of the row that went on for hundreds. It opens a list with a search, sorted by language, with names tidied and repeats put together.\n- Movie and show names lose the tags providers put on them: \"4K-NF - Revenge (2026)\" is now \"Revenge\", with the year below it and 4K when it is. You can turn this off with Tidy names in Settings \u003e Connections.\n- More movies show the original poster in place of the provider\u0027s own, which is often stamped with logos and \"4K\".\n- For you is right under the bar on Movies and Shows, with Pick for me and Interests side by side. You can still move it in Customize.",
-    "sourceCommit":  "6bedc18d8974885daed104bcb1a8f556b9ea2ad1"
+    "versionCode":  522976,
+    "versionName":  "0.31.0",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.31.0-522976/streammate-522976.apk",
+    "sha256":  "a1ee759404f4ef77a12d9b5b1697c017346a93278b924015d9b72dd189fb08c9",
+    "size":  7679742,
+    "notes":  "- A movie or show that your provider and your own media server both have is one poster now, on Home and in Movies and Shows. Open it to pick which one to stream from.\n- Other streams: when a game, show or channel has more than one stream, the player has a Streams button that lists them. If the one you\u0027re on keeps stopping, the next one is offered on screen, and OK on the remote switches to it.\n- On now finds many more movies and shows. It uses the guide\u0027s genres, what your providers have on demand, and more lookups, in every category except sports, news and the like. On Shows, it also lists what 24/7 channels play, even with no guide.\n- On a TV, going back to Sports from a game puts the remote on that game again.\n- The bar on Movies and Shows (Discover, On now, Coming up, On demand, Library) has the same rounded style as the Library\u0027s own bar. So does the one on Sports (For you, Events, Channels).\n- On a phone, one or two favorites under Live \u0026 coming up on Home stay small instead of filling the row.",
+    "sourceCommit":  "bc223aee48ad6e666e3417d66e7a7f944111c379"
 }
