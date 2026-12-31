@@ -1,9 +1,9 @@
 {
-    "versionCode":  522976,
-    "versionName":  "0.31.0",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.31.0-522976/streammate-522976.apk",
-    "sha256":  "a1ee759404f4ef77a12d9b5b1697c017346a93278b924015d9b72dd189fb08c9",
-    "size":  7679742,
-    "notes":  "- A movie or show that your provider and your own media server both have is one poster now, on Home and in Movies and Shows. Open it to pick which one to stream from.\n- Other streams: when a game, show or channel has more than one stream, the player has a Streams button that lists them. If the one you\u0027re on keeps stopping, the next one is offered on screen, and OK on the remote switches to it.\n- On now finds many more movies and shows. It uses the guide\u0027s genres, what your providers have on demand, and more lookups, in every category except sports, news and the like. On Shows, it also lists what 24/7 channels play, even with no guide.\n- On a TV, going back to Sports from a game puts the remote on that game again.\n- The bar on Movies and Shows (Discover, On now, Coming up, On demand, Library) has the same rounded style as the Library\u0027s own bar. So does the one on Sports (For you, Events, Channels).\n- On a phone, one or two favorites under Live \u0026 coming up on Home stay small instead of filling the row.",
-    "sourceCommit":  "bc223aee48ad6e666e3417d66e7a7f944111c379"
+    "versionCode":  523135,
+    "versionName":  "0.31.1",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.31.1-523135/streammate-523135.apk",
+    "sha256":  "88e22e30a1b88d6aeffc4b8c4260f26194d24a5dc972b1cf3151fbaa504113a1",
+    "size":  7680138,
+    "notes":  "- StreamMate uses much less memory with big providers. On TV boxes it could freeze, go black and close by itself when memory ran out.\n- Switching profiles and adding favorites no longer make the app stall while it unlocks saved keys again and again.\n- Cleaner channel and category names: \"4K: TNT Sports ᵁ ³⁸⁴⁰ᴾ\" is just TNT Sports, and the category \"US| KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ\" is just Kids. A country, 4K, VIP or Backup stays after the name only where it helps tell them apart. Channels you already have change right away, and more of them can find their guide at the next update. To see your provider\u0027s own names, turn off Tidy names in Settings.\n- Categories you rename on your TV show your name for them on phones and tablets too.\n- On a TV, pressing Right while the player\u0027s controls show starts on the first button, Live, instead of skipping to Pause.",
+    "sourceCommit":  "55adedac1e49c5863e017eb2e041ca90e3e955fc"
 }
