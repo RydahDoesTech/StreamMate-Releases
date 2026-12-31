@@ -1,9 +1,9 @@
 {
-    "versionCode":  522706,
-    "versionName":  "0.29.1",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.29.1-522706/streammate-522706.apk",
-    "sha256":  "123289393b6a135310d03e5e00391971a7d945cc1cb10f5b731b7e243aca84be",
-    "size":  7646446,
-    "notes":  "- When you pick a show that\u0027s on live TV, channels that play it around the clock, like \"24/7 Family Guy\", are in the list too, even when they have no guide.\n- Movies and Shows have one bar near the top again, in place of the buttons that repeated it. Discover is the page as you know it, and On now, Coming up, On demand and Library open right under the bar.\n- My list shows a favorite show\u0027s 24/7 channel when the guide doesn\u0027t have it on anywhere.",
-    "sourceCommit":  "4bad28dd3601b237d8b5127c9f5b13721c93a5ad"
+    "versionCode":  522813,
+    "versionName":  "0.30.0",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.30.0-522813/streammate-522813.apk",
+    "sha256":  "93dc93d297ad63754d8d50f0479e5a3aa5cdc6028300856f95c03eb1f4f60076",
+    "size":  7663066,
+    "notes":  "- On demand has one button for categories in place of the row that went on for hundreds. It opens a list with a search, sorted by language, with names tidied and repeats put together.\n- Movie and show names lose the tags providers put on them: \"4K-NF - Revenge (2026)\" is now \"Revenge\", with the year below it and 4K when it is. You can turn this off with Tidy names in Settings \u003e Connections.\n- More movies show the original poster in place of the provider\u0027s own, which is often stamped with logos and \"4K\".\n- For you is right under the bar on Movies and Shows, with Pick for me and Interests side by side. You can still move it in Customize.",
+    "sourceCommit":  "6bedc18d8974885daed104bcb1a8f556b9ea2ad1"
 }
