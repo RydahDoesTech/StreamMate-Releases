@@ -1,9 +1,9 @@
 {
-    "versionCode":  525309,
-    "versionName":  "0.34.2",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.34.2-525309/streammate-525309.apk",
-    "sha256":  "adb4188e438b9d759c8aa6f78457fcbe0cd5ed3cca2b80ede1b96b66014df02c",
-    "size":  7746654,
-    "notes":  "- Fixed: when a provider turned away a second login, or didn\u0027t answer for it, its card could say nothing. Now the card says so, and a backup server that turned away your login isn\u0027t shown as one that didn\u0027t answer.\n- Addresses, usernames and passwords pasted from a provider\u0027s message work even with hidden characters in them. StreamMate takes them out.\n- Backup addresses pasted with nothing between them are told apart.",
-    "sourceCommit":  "cbf4498986bad3c76e122cd2a2d9844f448b1c5f"
+    "versionCode":  525458,
+    "versionName":  "0.34.3",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.34.3-525458/streammate-525458.apk",
+    "sha256":  "839a062e16139fba8005cb2bab2bc8399eb3102f310478dc029bc52997adcad5",
+    "size":  7763266,
+    "notes":  "- Fixed: a favorite show could be on right now and missing from Home, with its banner saying \"Coming Up\". Many guides put the episode\u0027s name in the title, like \"SpongeBob SquarePants - Rock Bottom\". Home, Favorites, Movies and Shows now know it\u0027s the show.\n- The same goes for titles with a small \"New\" or \"Live\" mark after them.\n- \"Record every episode\" and new episode reminders find those episodes too. Favoriting one from the guide favorites the show.\n- Channels a provider labels \"TV - Nicktoons\" or \"TV: Nicktoons\" are just \"Nicktoons\". Names you gave channels yourself stay.\n- The guide itself still shows each episode\u0027s name.",
+    "sourceCommit":  "a3c439128bbf8a566807d6860bc85b314d340f59"
 }
