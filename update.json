@@ -1,9 +1,9 @@
 {
-    "versionCode":  524588,
-    "versionName":  "0.34.0",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.34.0-524588/streammate-524588.apk",
-    "sha256":  "0b84ece1e629e841061153af06ab3718ab35455327545b4e907fa1e9ef73e71d",
-    "size":  7746398,
-    "notes":  "- Two accounts at the same provider now work as one. Edit the provider and choose Add another login: your channels, favorites and guide stay as they are and load only once.\n- Each stream uses a login that\u0027s free, so two TVs can watch at once, or you can record one channel while you watch another. If a login is refused, the other is tried.\n- Want a TV to always use the same login? Pick it under \"This device uses\".\n- The provider\u0027s card shows how many streams you have at once, and any login that isn\u0027t working or is about to expire.",
-    "sourceCommit":  "a6dc916287c67f485fd3b749725e5e64794244de"
+    "versionCode":  524735,
+    "versionName":  "0.34.1",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.34.1-524735/streammate-524735.apk",
+    "sha256":  "c78a1b390b2dfa6964e325192e6aed0fd64ce0157f69ec3433d199d940ccebef",
+    "size":  7746510,
+    "notes":  "- Fixed: with a big provider and many hidden categories, a TV could take minutes to switch profiles, even after the right PIN. Channel lists load much faster there now too.\n- Switching profiles, starring a channel and hiding or locking one no longer wait for a provider\u0027s update to finish.\n- If a switch does take a moment, the screen says so.",
+    "sourceCommit":  "533d7beb858953f3a997bacdfb8ae81b43908bfd"
 }
