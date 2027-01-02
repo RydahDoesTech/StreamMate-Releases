@@ -1,9 +1,9 @@
 {
-    "versionCode":  525538,
-    "versionName":  "0.34.4",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.34.4-525538/streammate-525538.apk",
-    "sha256":  "ab34c97cfff9649b177fe817f4b3e0c1180c231212bafc8a4f5e9eea5000d4a4",
-    "size":  7779970,
-    "notes":  "- Movies and shows a provider labels \"Top - Dune: Part Two\" are just \"Dune: Part Two\", everywhere in the app. Other list labels like \"Top 10\", \"New\" and \"Trending\" go too.\n- Labels StreamMate hasn\u0027t seen before are found by checking with TMDB: when TMDB knows a provider\u0027s titles without what\u0027s in front of them, that comes off. It happens in the background, so a label can show for a little while at first.\n- The banners on Home, Movies and Shows use your own media server\u0027s copy of a title when you have one.\n- Favorites and Recently watched on Home show banner art of the movie or show that\u0027s on far more often, and on phones too. Channels with nothing to show, like news, keep their logo.\n- A channel in those rows that\u0027s showing a game has a small scorecard: a team on each side and the live score between them.\n- When the app starts, a show that\u0027s on right now says \"Live\" in Home\u0027s banner sooner, instead of \"Coming Up\" until the whole guide is read.",
-    "sourceCommit":  "cf845173fc62fb823843f49aca3712aed9d4b60d"
+    "versionCode":  525603,
+    "versionName":  "0.34.5",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.34.5-525603/streammate-525603.apk",
+    "sha256":  "33af048c58bc9e969b71009861cc866a9af39c8a8025e8a5fb38c3f74501b4e4",
+    "size":  7780094,
+    "notes":  "- Art on Home\u0027s Favorites and Recently watched channels shows much sooner after the app opens, and what was found is kept for next time.\n- With more than one login at a provider, its card in Providers says when each one expires.\n- On phones, a channel\u0027s name is smaller when its tile shows a score, so names with both teams in them fit better.\n- Backup servers get a second try before the card says one didn\u0027t answer.",
+    "sourceCommit":  "891de1dd6dc26af13f3fc3b9c574ab02a126d633"
 }
