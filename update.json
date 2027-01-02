@@ -1,9 +1,9 @@
 {
-    "versionCode":  525603,
-    "versionName":  "0.34.5",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.34.5-525603/streammate-525603.apk",
-    "sha256":  "33af048c58bc9e969b71009861cc866a9af39c8a8025e8a5fb38c3f74501b4e4",
-    "size":  7780094,
-    "notes":  "- Art on Home\u0027s Favorites and Recently watched channels shows much sooner after the app opens, and what was found is kept for next time.\n- With more than one login at a provider, its card in Providers says when each one expires.\n- On phones, a channel\u0027s name is smaller when its tile shows a score, so names with both teams in them fit better.\n- Backup servers get a second try before the card says one didn\u0027t answer.",
-    "sourceCommit":  "891de1dd6dc26af13f3fc3b9c574ab02a126d633"
+    "versionCode":  525884,
+    "versionName":  "0.35.0",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.35.0-525884/streammate-525884.apk",
+    "sha256":  "e488911bc60132b28f91d5c18bacfc428362814ab7b90ef87fe640cf653300f7",
+    "size":  7798183,
+    "notes":  "- Use your own channel logos: paste a link to a GitHub repo of logos in Settings \u003e Connections \u003e Your own logos. They\u0027re matched to your channels by name, and used before your provider\u0027s. On a TV, scan the code there to paste the link on your phone.\n- Pick a channel\u0027s logo yourself: in its options, Edit channel \u003e Change logo shows the logos that could fit, with a search.\n- Find missing channel logos now gets the ones kept on Wikimedia, which never loaded before.\n- All white channel logos can be seen in light mode, and all black ones in dark mode.\n- Inside each section of a TV Guide category, channels now go A to Z. To have the best known first again, use Channel order in Settings \u003e TV guide.",
+    "sourceCommit":  "e9a024bd00892113d5c5a92c1511be5585cc3332"
 }
