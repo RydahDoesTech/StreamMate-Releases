@@ -1,9 +1,9 @@
 {
-    "versionCode":  525884,
-    "versionName":  "0.35.0",
-    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.35.0-525884/streammate-525884.apk",
-    "sha256":  "e488911bc60132b28f91d5c18bacfc428362814ab7b90ef87fe640cf653300f7",
-    "size":  7798183,
-    "notes":  "- Use your own channel logos: paste a link to a GitHub repo of logos in Settings \u003e Connections \u003e Your own logos. They\u0027re matched to your channels by name, and used before your provider\u0027s. On a TV, scan the code there to paste the link on your phone.\n- Pick a channel\u0027s logo yourself: in its options, Edit channel \u003e Change logo shows the logos that could fit, with a search.\n- Find missing channel logos now gets the ones kept on Wikimedia, which never loaded before.\n- All white channel logos can be seen in light mode, and all black ones in dark mode.\n- Inside each section of a TV Guide category, channels now go A to Z. To have the best known first again, use Channel order in Settings \u003e TV guide.",
-    "sourceCommit":  "e9a024bd00892113d5c5a92c1511be5585cc3332"
+    "versionCode":  525944,
+    "versionName":  "0.36.0",
+    "apk":  "https://github.com/RydahDoesTech/StreamMate-Releases/releases/download/v0.36.0-525944/streammate-525944.apk",
+    "sha256":  "557ba2bedab8e1d5891ca6e5a464a43429f2c057899f03dd0f941d251e0bef00",
+    "size":  7798971,
+    "notes":  "- Type on your phone instead of with the TV\u0027s remote: with your phone as the remote (Settings \u003e Remote control), any text box you select on the TV shows up on the phone to type or paste in. Passwords already filled in never show on the phone.\n- The pages for Seerr and for your own Simkl, Trakt or TMDB key have a code to scan, so you can start typing on your phone right there.",
+    "sourceCommit":  "ce3d0c9ad07a3765f17fc8c9ff72ca29cbaced15"
 }
